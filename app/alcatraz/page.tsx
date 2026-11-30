@@ -12,7 +12,7 @@ const BOOK_INFO = {
   auteur: "Nicholas Gagnon",
   categorie: "Thriller & Suspense Romantique",
   pages: 260,
-  couverture: "/livres/alcatraz.png",
+  couverture: "/livres/La Cite d'Alcatraz.jpg",
   epubUrl: "/livres/la-cite-dAlcatraz.epub",
   badge: "NOUVEAUTÉ",
   accroche: "Entre le maître impitoyable de la forteresse et sa captive indomptable, succomber devient le plus fatal des pièges.",
@@ -32,25 +32,25 @@ const AUTRES_LIVRES_RECOMMANDES = [
   {
     titre: "Les Enfants Rois",
     categorie: "Drame Psychologique",
-    couverture: "/livres/couvertureterminer.png",
+    couverture: "/livres/Les Enfants Rois.jpg",
     lien: "/les-enfants-rois",
   },
   {
     titre: "L'enfant intouchable",
     categorie: "Trilogie Thriller",
-    couverture: "/livres/enfant%20couverture%20reel%201.png",
+    couverture: "/livres/L'Enfant Intouchable 1.jpg",
     lien: "/trilogie-enfant-intouchable",
   },
   {
     titre: "La Proposition",
     categorie: "Roman & Suspense",
-    couverture: "/livres/La Proposition.png",
+    couverture: "/livres/La proposition.jpg",
     lien: "https://echosai.ca",
   },
   {
     titre: "Fracture Cognitive",
     categorie: "Thriller Psychologique",
-    couverture: "/livres/Couverture.png",
+    couverture: "/livres/Fracture Cognitive.jpg",
     lien: "https://echosai.ca",
   },
 ];
