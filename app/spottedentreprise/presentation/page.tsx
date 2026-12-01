@@ -178,6 +178,104 @@ export default function SpottedEntrepriseHome() {
         </div>
       </section>
 
+      {/* TROISIÈME VAGUE — 4 NOUVEAUX PROBLÈMES (1er déc. 2026) */}
+      <section id="vague3" className="space-y-6">
+        <h2 className="text-2xl font-extrabold text-slate-900">
+          La troisième vague
+        </h2>
+
+        <div className="grid gap-6 md:grid-cols-3">
+          {/* 7. Ton associé veut vendre sa part */}
+          <Link
+            href="/spottedentreprise/associe-vendre-sa-part"
+            className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
+          >
+            <div className="space-y-3">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded">
+                7. Associé
+              </span>
+              <h3 className="text-xl font-bold text-slate-900 group-hover:text-amber-600">
+                Ton associé veut vendre sa part et tu n&apos;as pas
+                l&apos;argent pour la racheter
+              </h3>
+              <p className="text-sm text-slate-600">
+                Il veut partir et te vendre sa moitié au prix trouvé sur
+                Google. Voici comment ne pas te faire avoir.
+              </p>
+            </div>
+            <p className="mt-4 text-sm font-bold text-amber-600">
+              Voici comment ne pas te faire avoir →
+            </p>
+          </Link>
+
+          {/* 8. Ton resto ou ton gym a perdu la moitié de ses revenus */}
+          <Link
+            href="/spottedentreprise/revenus-en-chute"
+            className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
+          >
+            <div className="space-y-3">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded">
+                8. Revenus
+              </span>
+              <h3 className="text-xl font-bold text-slate-900 group-hover:text-amber-600">
+                Ton resto ou ton gym a perdu la moitié de ses revenus
+              </h3>
+              <p className="text-sm text-slate-600">
+                Ouvert depuis 10 ans, revenus stables jusque-là, -50 % en un
+                an.
+              </p>
+            </div>
+            <p className="mt-4 text-sm font-bold text-amber-600">
+              Voici comment trouver pourquoi →
+            </p>
+          </Link>
+
+          {/* 9. Tu as vendu ton entreprise et les acheteurs ne paient plus */}
+          <Link
+            href="/spottedentreprise/vente-entreprise-non-payee"
+            className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
+          >
+            <div className="space-y-3">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded">
+                9. Vente
+              </span>
+              <h3 className="text-xl font-bold text-slate-900 group-hover:text-amber-600">
+                Tu as vendu ton entreprise et les acheteurs ne paient plus
+              </h3>
+              <p className="text-sm text-slate-600">
+                Premier versement reçu, puis plus rien — pendant que
+                l&apos;entreprise continue de faire de l&apos;argent.
+              </p>
+            </div>
+            <p className="mt-4 text-sm font-bold text-amber-600">
+              Voici comment te faire payer →
+            </p>
+          </Link>
+
+          {/* 10. Tu n'as pas déclaré tes impôts depuis 6 ans */}
+          <Link
+            href="/spottedentreprise/impots-6-ans-arc"
+            className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
+          >
+            <div className="space-y-3">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded">
+                10. Impôts
+              </span>
+              <h3 className="text-xl font-bold text-slate-900 group-hover:text-amber-600">
+                Tu n&apos;as pas déclaré tes impôts depuis 6 ans
+              </h3>
+              <p className="text-sm text-slate-600">
+                Et là, l&apos;ARC t&apos;envoie une lettre. Il y a une façon
+                de t&apos;en sortir.
+              </p>
+            </div>
+            <p className="mt-4 text-sm font-bold text-amber-600">
+              Voici comment t&apos;en sortir →
+            </p>
+          </Link>
+        </div>
+      </section>
+
       {/* DEUXIÈME BLOC — PROBLÈMES D'AFFAIRES */}
       <section
         id="affaires"
