@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export default function SpottedEntrepriseHome() {
   return (
-    <div className="space-y-12">
+    <div className="space-y-6">
       {/* HERO — LE GROS TITRE ET L'ACCROCHE */}
       <section className="bg-white rounded-2xl p-6 sm:p-10 border border-slate-200 shadow-sm space-y-5">
         <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
@@ -59,9 +59,9 @@ export default function SpottedEntrepriseHome() {
             </p>
           </Link>
 
-          {/* 2. Rocket Money ne marche pas au Canada */}
+          {/* 2. Netflix, Spotify, le gym... tu les payes encore ? */}
           <Link
-            href="/spottedentreprise/rocket-money-canada"
+            href="/spottedentreprise/abonnements-perso-oublies"
             className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -69,11 +69,11 @@ export default function SpottedEntrepriseHome() {
                 2. Abonnements perso
               </span>
               <h3 className="text-xl font-bold text-slate-900 group-hover:text-amber-600">
-                Rocket Money ne marche pas au Canada
+                Netflix, Spotify, le gym... tu les payes encore ?
               </h3>
               <p className="text-sm text-slate-600">
-                L'app la plus connue pour retrouver tes abonnements ne marche
-                pas ici. Voici ce que les Canadiens utilisent pour vrai.
+                Des abonnements que t'as oubliés, qui passent chaque mois.
+                Voici ce que les Canadiens utilisent pour vrai.
               </p>
             </div>
             <p className="mt-4 text-sm font-bold text-amber-600">

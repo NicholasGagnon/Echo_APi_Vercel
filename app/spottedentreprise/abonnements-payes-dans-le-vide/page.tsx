@@ -38,7 +38,7 @@ export const metadata = {
 
 export default function AbonnementsPayesDansLeVide() {
   return (
-    <div className="space-y-12">
+    <div className="space-y-6">
       {/* HERO — TITRE SUR LE FOND SPOTTED ENTREPRISE */}
       <section
         className="rounded-2xl p-6 sm:p-10 space-y-5 bg-cover bg-center"
@@ -195,11 +195,10 @@ export default function AbonnementsPayesDansLeVide() {
         <ul className="space-y-2">
           <li>
             <Link
-              href="/spottedentreprise/rocket-money-canada"
+              href="/spottedentreprise/abonnements-perso-oublies"
               className="text-amber-400 font-semibold hover:underline"
             >
-              Rocket Money ne marche pas au Canada — voici ce que les
-              Canadiens utilisent →
+              Netflix, Spotify, le gym... tu les payes encore ? →
             </Link>
           </li>
           <li>
