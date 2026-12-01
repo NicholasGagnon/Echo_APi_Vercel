@@ -47,7 +47,7 @@ const PRICES: Record<CurrencyCode, { amount: string; symbol: string; cents: numb
 export default function LibrairieClient({ books }: { books: Book[] }) {
   const [lang, setLang] = useState<Lang>("fr");
   const [theme, setTheme] = useState<ThemeMode>("dark");
-  const [currency, setCurrency] = useState<CurrencyCode>("CAD");
+  const [currency, setCurrency] = useState<CurrencyCode>("EUR");
   const [user, setUser] = useState<any>(null);
   const [userTier, setUserTier] = useState<string>("free");
   const [selectedBook, setSelectedBook] = useState<Book | null>(null);

@@ -105,6 +105,79 @@ export default function SpottedEntrepriseHome() {
         </div>
       </section>
 
+      {/* DEUXIÈME VAGUE — 3 NOUVEAUX PROBLÈMES (1er déc. 2026) */}
+      <section id="suite" className="space-y-6">
+        <h2 className="text-2xl font-extrabold text-slate-900">La suite</h2>
+
+        <div className="grid gap-6 md:grid-cols-3">
+          {/* 4. BMO veut 7 000 $ bloqués */}
+          <Link
+            href="/spottedentreprise/bmo-frais-compte"
+            className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
+          >
+            <div className="space-y-3">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded">
+                4. Banque
+              </span>
+              <h3 className="text-xl font-bold text-slate-900 group-hover:text-amber-600">
+                BMO veut 7 000 $ bloqués sinon 30,95 $ par mois
+              </h3>
+              <p className="text-sm text-slate-600">
+                À partir du 1er février, ta banque veut plus d'argent bloqué
+                à 0 % pour t'éviter des frais.
+              </p>
+            </div>
+            <p className="mt-4 text-sm font-bold text-amber-600">
+              Voici comment garder ton compte gratuit →
+            </p>
+          </Link>
+
+          {/* 5. Ton gros client vient de passer à Net90 */}
+          <Link
+            href="/spottedentreprise/facture-net90"
+            className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
+          >
+            <div className="space-y-3">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded">
+                5. Clients
+              </span>
+              <h3 className="text-xl font-bold text-slate-900 group-hover:text-amber-600">
+                Ton gros client vient de passer à Net90
+              </h3>
+              <p className="text-sm text-slate-600">
+                Ta facture de 60 000 $ attend 60 jours de plus, mais toi tu
+                dois payer tes fournisseurs tout de suite.
+              </p>
+            </div>
+            <p className="mt-4 text-sm font-bold text-amber-600">
+              Voici comment te faire payer quand même →
+            </p>
+          </Link>
+
+          {/* 6. Un cabinet a poursuivi 155 sites web */}
+          <Link
+            href="/spottedentreprise/site-web-poursuites"
+            className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
+          >
+            <div className="space-y-3">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded">
+                6. Site web
+              </span>
+              <h3 className="text-xl font-bold text-slate-900 group-hover:text-amber-600">
+                Un cabinet a poursuivi 155 sites web en 1 an
+              </h3>
+              <p className="text-sm text-slate-600">
+                Toujours les 2 mêmes détails : des images sans description
+                et des liens qui ne disent pas où ils mènent.
+              </p>
+            </div>
+            <p className="mt-4 text-sm font-bold text-amber-600">
+              Voici comment vérifier le tien →
+            </p>
+          </Link>
+        </div>
+      </section>
+
       {/* DEUXIÈME BLOC — PROBLÈMES D'AFFAIRES */}
       <section
         id="affaires"
