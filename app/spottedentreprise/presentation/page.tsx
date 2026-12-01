@@ -12,9 +12,9 @@ export default function SpottedEntrepriseHome() {
         </h1>
         <div className="space-y-2 text-lg text-slate-700">
           <p>
-            Tu payes pour des choses que tu n'utilises plus. Ton logiciel
-            te coûte plus cher que ce qu'il devrait. La banque reprend ton
-            argent sans te le demander.
+            Tu payes pour des choses que tu n'utilises plus. L'app la plus
+            connue pour retrouver tes abonnements ne marche pas au Canada. Tu
+            ne sais pas où passe ton argent chaque mois.
           </p>
           <p className="font-semibold text-slate-900">
             Ici, on te montre le vrai problème — et voici comment le régler.
@@ -39,7 +39,7 @@ export default function SpottedEntrepriseHome() {
         <div className="grid gap-6 md:grid-cols-3">
           {/* 1. Les abonnements que tu payes dans le vide */}
           <Link
-            href="/spottedentreprise/abonnements-dans-le-vide"
+            href="/spottedentreprise/abonnements-payes-dans-le-vide"
             className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -59,47 +59,47 @@ export default function SpottedEntrepriseHome() {
             </p>
           </Link>
 
-          {/* 2. QuickBooks coûte plus cher quand ton équipe grandit */}
+          {/* 2. Rocket Money ne marche pas au Canada */}
           <Link
-            href="/spottedentreprise/quickbooks-hausse-equipe"
+            href="/spottedentreprise/rocket-money-canada"
             className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
           >
             <div className="space-y-3">
               <span className="inline-block text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded">
-                2. Logiciels
+                2. Abonnements perso
               </span>
               <h3 className="text-xl font-bold text-slate-900 group-hover:text-amber-600">
-                QuickBooks coûte plus cher quand ton équipe grandit
+                Rocket Money ne marche pas au Canada
               </h3>
               <p className="text-sm text-slate-600">
-                85 $ pour 3 personnes, 140 $ pour 4, 340 $ pour 6. Beaucoup de
-                monde paye le gros plan sans en avoir besoin.
+                L'app la plus connue pour retrouver tes abonnements ne marche
+                pas ici. Voici ce que les Canadiens utilisent pour vrai.
               </p>
             </div>
             <p className="mt-4 text-sm font-bold text-amber-600">
-              Voici comment payer moins, sans changer de logiciel →
+              Voici ce que les Canadiens utilisent →
             </p>
           </Link>
 
-          {/* 3. Le chargeback : la banque reprend ton argent */}
+          {/* 3. Tu sais pas où passe ton argent chaque mois ? */}
           <Link
-            href="/spottedentreprise/chargeback-banque-reprend-argent"
+            href="/spottedentreprise/ou-passe-ton-argent"
             className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
           >
             <div className="space-y-3">
               <span className="inline-block text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded">
-                3. Paiements
+                3. Budget
               </span>
               <h3 className="text-xl font-bold text-slate-900 group-hover:text-amber-600">
-                Le chargeback : la banque reprend ton argent
+                Tu sais pas où passe ton argent chaque mois ?
               </h3>
               <p className="text-sm text-slate-600">
-                Ton client a reçu sa commande, et la banque lui redonne son
-                argent quand même — même avec ta preuve de livraison.
+                L'argent rentre, l'argent sort, et à la fin du mois, tu sais
+                pas où il est passé.
               </p>
             </div>
             <p className="mt-4 text-sm font-bold text-amber-600">
-              Voici comment te protéger →
+              Voici comment le suivre →
             </p>
           </Link>
         </div>
