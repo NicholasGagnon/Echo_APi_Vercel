@@ -276,6 +276,84 @@ export default function SpottedEntrepriseHome() {
         </div>
       </section>
 
+      {/* QUATRIÈME VAGUE — 3 NOUVEAUX PROBLÈMES (1er déc. 2026) */}
+      <section id="vague4" className="space-y-6">
+        <h2 className="text-2xl font-extrabold text-slate-900">
+          La quatrième vague
+        </h2>
+
+        <div className="grid gap-6 md:grid-cols-3">
+          {/* 11. Annuler un outil à 300 $ pour le refaire à 8 000 $ */}
+          <Link
+            href="/spottedentreprise/300-vs-8000-refaire-soi-meme"
+            className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
+          >
+            <div className="space-y-3">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded">
+                11. Refaire soi-même
+              </span>
+              <h3 className="text-xl font-bold text-slate-900 group-hover:text-amber-600">
+                Annuler un outil à 300 $ par mois pour le refaire à 8 000 $
+                par mois
+              </h3>
+              <p className="text-sm text-slate-600">
+                Ton client annule, embauche un développeur, 3 mois plus tard
+                la copie est pire que l&apos;original.
+              </p>
+            </div>
+            <p className="mt-4 text-sm font-bold text-amber-600">
+              Voici comment calculer le vrai prix →
+            </p>
+          </Link>
+
+          {/* 12. Ton client a reçu sa commande et la banque a repris tes 2 400 $ */}
+          <Link
+            href="/spottedentreprise/chargeback-preuve-livraison"
+            className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
+          >
+            <div className="space-y-3">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded">
+                12. Chargeback
+              </span>
+              <h3 className="text-xl font-bold text-slate-900 group-hover:text-amber-600">
+                Ton client a reçu sa commande et la banque a repris tes
+                2 400 $
+              </h3>
+              <p className="text-sm text-slate-600">
+                Il a signé pour la livraison, tu as les photos et son texto —
+                et la banque a quand même repris ton argent.
+              </p>
+            </div>
+            <p className="mt-4 text-sm font-bold text-amber-600">
+              Voici comment te protéger →
+            </p>
+          </Link>
+
+          {/* 13. QuickBooks te coûte 110 $ par mois, la 6e personne te fait passer à 220 $ */}
+          <Link
+            href="/spottedentreprise/quickbooks-plan-trop-cher"
+            className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
+          >
+            <div className="space-y-3">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded">
+                13. QuickBooks
+              </span>
+              <h3 className="text-xl font-bold text-slate-900 group-hover:text-amber-600">
+                QuickBooks te coûte 110 $ par mois, la 6e personne te fait
+                passer à 220 $
+              </h3>
+              <p className="text-sm text-slate-600">
+                Beaucoup de monde paye le gros plan sans utiliser ce
+                qu&apos;il offre.
+              </p>
+            </div>
+            <p className="mt-4 text-sm font-bold text-amber-600">
+              Voici comment vérifier →
+            </p>
+          </Link>
+        </div>
+      </section>
+
       {/* DEUXIÈME BLOC — PROBLÈMES D'AFFAIRES */}
       <section
         id="affaires"
