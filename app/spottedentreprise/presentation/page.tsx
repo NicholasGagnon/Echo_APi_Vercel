@@ -354,6 +354,83 @@ export default function SpottedEntrepriseHome() {
         </div>
       </section>
 
+      {/* CINQUIÈME VAGUE — 3 NOUVEAUX PROBLÈMES (1er déc. 2026) */}
+      <section id="vague5" className="space-y-6">
+        <h2 className="text-2xl font-extrabold text-slate-900">
+          La cinquième vague
+        </h2>
+
+        <div className="grid gap-6 md:grid-cols-3">
+          {/* 14. Ton commerce est #1 sur Google, mais ChatGPT ne connaît même pas ton nom */}
+          <Link
+            href="/spottedentreprise/invisible-chatgpt"
+            className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
+          >
+            <div className="space-y-3">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded">
+                14. Invisible dans ChatGPT
+              </span>
+              <h3 className="text-xl font-bold text-slate-900 group-hover:text-amber-600">
+                Ton commerce est #1 sur Google, mais ChatGPT ne connaît même
+                pas ton nom
+              </h3>
+              <p className="text-sm text-slate-600">
+                44 commerces sur 50 sont invisibles pour les IA — même ceux
+                qui sont premiers sur Google.
+              </p>
+            </div>
+            <p className="mt-4 text-sm font-bold text-amber-600">
+              Voici comment te faire voir par les IA →
+            </p>
+          </Link>
+
+          {/* 15. Cursor t'a facturé 2 799 $ malgré ta limite de 1 000 $, puis 2 244 $ une deuxième fois */}
+          <Link
+            href="/spottedentreprise/facture-ia-cursor"
+            className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
+          >
+            <div className="space-y-3">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded">
+                15. Facture IA
+              </span>
+              <h3 className="text-xl font-bold text-slate-900 group-hover:text-amber-600">
+                Cursor t&apos;a facturé 2 799 $ malgré ta limite de 1 000 $,
+                puis 2 244 $ une deuxième fois
+              </h3>
+              <p className="text-sm text-slate-600">
+                Il t&apos;a remboursé 1 799 $... puis il t&apos;a facturé
+                2 244 $ une deuxième fois, pour la même utilisation.
+              </p>
+            </div>
+            <p className="mt-4 text-sm font-bold text-amber-600">
+              Voici comment ne plus jamais te faire avoir →
+            </p>
+          </Link>
+
+          {/* 16. La mise à jour de Windows 11 a tué ton imprimante */}
+          <Link
+            href="/spottedentreprise/windows-11-impression"
+            className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
+          >
+            <div className="space-y-3">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded">
+                16. Imprimante
+              </span>
+              <h3 className="text-xl font-bold text-slate-900 group-hover:text-amber-600">
+                La mise à jour de Windows 11 a tué ton imprimante
+              </h3>
+              <p className="text-sm text-slate-600">
+                Plus rien n&apos;imprime, et le problème vient de la mise à
+                jour elle-même.
+              </p>
+            </div>
+            <p className="mt-4 text-sm font-bold text-amber-600">
+              Voici comment réparer ça →
+            </p>
+          </Link>
+        </div>
+      </section>
+
       {/* DEUXIÈME BLOC — PROBLÈMES D'AFFAIRES */}
       <section
         id="affaires"

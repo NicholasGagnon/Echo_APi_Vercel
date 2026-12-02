@@ -619,6 +619,19 @@ Ce livre nous montre une façon de vivre sans ego et sans masque. Des gens qui s
     themes: ["deuxième voix", "pensées des adultes", "enfance", "mensonges", "anniversaire"],
     description: `Et si vous entendiez tout ce que les adultes pensent vraiment, derrière leurs sourires ? Max a dix ans et il entend la deuxième voix : ce que sa mère, son père et sa maîtresse pensent vraiment quand ils lui sourient. Il apprend à se faire petit, à ne pas déranger. Jusqu'au jour où il découvre qu'une seule phrase suffit pour faire reculer quelqu'un.`,
   },
+  {
+    id: "la-rodeuse-du-vice-sombre-fr",
+    slug: "la-rodeuse-du-vice-sombre",
+    langue: "fr",
+    titre: "La Rôdeuse du Vice Sombre",
+    auteur: "Nicholas Gagnon",
+    categorie: "Thriller Psychologique",
+    pages: 162,
+    imageCouverture: "/livres/La Rôdeuse du Vice Sombre.png",
+    epubUrl: "/livres/la-rodeuse-du-vice-sombre-fr.epub",
+    themes: ["immeuble noir", "violences cachées", "carnet", "survie", "voisins"],
+    description: `À 24 ans, Cyn signe pour le 4B d'un immeuble noir : loyer bradé. Dès le premier jour, la gardienne la prévient. Ici, les locataires fuient la nuit. Entre une mère qui affame son enfant en silence, une femme qui fait battre son mari et un homme qui s'est acheté un faux fils, Cyn n'a plus le choix : pour survivre au numéro 17, elle doit apprendre à gérer l'horreur sans faire de faux pas.`,
+  },
   // =========================================================================
   // 🇬🇧 OUVRAGES EN ANGLAIS
   // =========================================================================
@@ -1050,5 +1063,18 @@ Five stories. Five extraordinary destinies. Five unforgettable encounters with t
     epubUrl: "/livres/the-deadly-truth-of-adults.epub",
     themes: ["second voice", "adults' thoughts", "childhood", "lies", "birthday"],
     description: `What if you could hear everything adults really think, behind their smiles? Max is ten years old and he hears the second voice: what his mother, his father and his teacher really think when they smile at him. He learns to make himself small, not to bother anyone. Until the day he discovers that a single sentence is enough to make someone step back.`,
+  },
+  {
+    id: "the-stalker-of-dark-vice-en",
+    slug: "the-stalker-of-dark-vice",
+    langue: "en",
+    titre: "The Stalker of Dark Vice",
+    auteur: "Nicholas Gagnon",
+    categorie: "Psychological Thriller",
+    pages: 158,
+    imageCouverture: "/livres/La Rôdeuse du Vice Sombre_ang.png",
+    epubUrl: "/livres/the-stalker-of-dark-vice.epub",
+    themes: ["black building", "hidden violence", "notebook", "survival", "neighbours"],
+    description: `At 24, Cyn signs for 4B in a black building: rent slashed, zero questions. From the first day, the caretaker warns her. Here, tenants flee in the night. Caught between a mother starving her child in silence, a woman who has her husband beaten, and a man who bought himself a fake son, Cyn has no choice: to survive at number 17, she must learn to manage horror without putting a foot wrong.`,
   },
 ];
