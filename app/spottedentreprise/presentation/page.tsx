@@ -431,6 +431,82 @@ export default function SpottedEntrepriseHome() {
         </div>
       </section>
 
+      {/* SIXIÈME VAGUE — 3 NOUVEAUX PROBLÈMES (2 déc. 2026) */}
+      <section id="vague6" className="space-y-6">
+        <h2 className="text-2xl font-extrabold text-slate-900">
+          La sixième vague
+        </h2>
+
+        <div className="grid gap-6 md:grid-cols-3">
+          {/* 17. Wealthsimple coupe tes intérêts de moitié et met fin à tes récompenses */}
+          <Link
+            href="/spottedentreprise/wealthsimple-fin-recompenses"
+            className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
+          >
+            <div className="space-y-3">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded">
+                17. Wealthsimple
+              </span>
+              <h3 className="text-xl font-bold text-slate-900 group-hover:text-amber-600">
+                Wealthsimple coupe tes intérêts de moitié et met fin à tes
+                récompenses
+              </h3>
+              <p className="text-sm text-slate-600">
+                Ta paie passe de 2,25 % à 1 % — et tes récompenses
+                disparaissent en janvier.
+              </p>
+            </div>
+            <p className="mt-4 text-sm font-bold text-amber-600">
+              Voici comment récupérer ce qui te revient →
+            </p>
+          </Link>
+
+          {/* 18. Shopify a retiré 3 800 applis en une nuit */}
+          <Link
+            href="/spottedentreprise/shopify-3800-applis-retirees"
+            className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
+          >
+            <div className="space-y-3">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded">
+                18. Shopify
+              </span>
+              <h3 className="text-xl font-bold text-slate-900 group-hover:text-amber-600">
+                Shopify a retiré 3 800 applis en une nuit
+              </h3>
+              <p className="text-sm text-slate-600">
+                La tienne peut disparaître sans que tu aies rien fait — et
+                elle arrête de marcher le 1er avril.
+              </p>
+            </div>
+            <p className="mt-4 text-sm font-bold text-amber-600">
+              Voici comment vérifier les tiennes →
+            </p>
+          </Link>
+
+          {/* 19. Copilot peut modifier tes fichiers sans te le demander */}
+          <Link
+            href="/spottedentreprise/copilot-modifie-fichiers"
+            className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
+          >
+            <div className="space-y-3">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded">
+                19. Copilot
+              </span>
+              <h3 className="text-xl font-bold text-slate-900 group-hover:text-amber-600">
+                Copilot peut modifier tes fichiers sans te le demander
+              </h3>
+              <p className="text-sm text-slate-600">
+                Tu lui demandes de relire. Il modifie — sans te demander,
+                sans te dire lequel.
+              </p>
+            </div>
+            <p className="mt-4 text-sm font-bold text-amber-600">
+              Voici comment l&apos;empêcher →
+            </p>
+          </Link>
+        </div>
+      </section>
+
       {/* DEUXIÈME BLOC — PROBLÈMES D'AFFAIRES */}
       <section
         id="affaires"
