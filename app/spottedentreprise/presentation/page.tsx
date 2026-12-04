@@ -507,6 +507,80 @@ export default function SpottedEntrepriseHome() {
         </div>
       </section>
 
+      {/* SEPTIÈME VAGUE — 1 NOUVEAU PROBLÈME (4 déc. 2026) */}
+      <section id="vague7" className="space-y-6">
+        <h2 className="text-2xl font-extrabold text-slate-900">
+          La septième vague
+        </h2>
+
+        <div className="grid gap-6 md:grid-cols-3">
+          {/* 20. Microsoft veut breveter une IA qui réécrit les paroles en direct */}
+          <Link
+            href="/spottedentreprise/microsoft-ia-reecrit-direct"
+            className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
+          >
+            <div className="space-y-3">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded">
+                20. Microsoft
+              </span>
+              <h3 className="text-xl font-bold text-slate-900 group-hover:text-amber-600">
+                Microsoft veut breveter une IA qui réécrit les paroles en
+                direct
+              </h3>
+              <p className="text-sm text-slate-600">
+                Même les vidéos en direct pourront mentir — et les lèvres
+                suivront.
+              </p>
+            </div>
+            <p className="mt-4 text-sm font-bold text-amber-600">
+              Voici comment repérer une vidéo truquée →
+            </p>
+          </Link>
+
+          {/* 21. 2 avis Google après 40 ans d'entreprise */}
+          <Link
+            href="/spottedentreprise/avis-google-2-avis-40-ans"
+            className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
+          >
+            <div className="space-y-3">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded">
+                21. Avis Google
+              </span>
+              <h3 className="text-xl font-bold text-slate-900 group-hover:text-amber-600">
+                2 avis Google après 40 ans d&apos;entreprise
+              </h3>
+              <p className="text-sm text-slate-600">
+                Ton concurrent en a 200. Le client choisit lui.
+              </p>
+            </div>
+            <p className="mt-4 text-sm font-bold text-amber-600">
+              Voici comment récolter des avis →
+            </p>
+          </Link>
+
+          {/* 22. GoDaddy a changé ton plan SSL sans te le dire */}
+          <Link
+            href="/spottedentreprise/godaddy-ssl-change-silencieux"
+            className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition flex flex-col justify-between"
+          >
+            <div className="space-y-3">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded">
+                22. GoDaddy
+              </span>
+              <h3 className="text-xl font-bold text-slate-900 group-hover:text-amber-600">
+                Ton site est hors ligne — et tu n&apos;as rien touché
+              </h3>
+              <p className="text-sm text-slate-600">
+                Ton hébergeur a changé ton plan SSL sans te le dire.
+              </p>
+            </div>
+            <p className="mt-4 text-sm font-bold text-amber-600">
+              Voici comment le remettre en ligne →
+            </p>
+          </Link>
+        </div>
+      </section>
+
       {/* DEUXIÈME BLOC — PROBLÈMES D'AFFAIRES */}
       <section
         id="affaires"
