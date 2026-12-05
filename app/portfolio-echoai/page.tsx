@@ -145,7 +145,7 @@ export default function PortfolioEchoai() {
           alt="EMPIRE BUSINESS logo — silver crown and skyline emblem"
           width={1536}
           height={1024}
-          className="w-full max-w-md h-auto"
+          style={{ width: 280, height: "auto" }}
         />
         <span className="inline-block text-xs font-bold uppercase tracking-wider bg-[#E8112D] text-white px-2.5 py-1 rounded">
           Portfolio — EMPIRE BUSINESS
