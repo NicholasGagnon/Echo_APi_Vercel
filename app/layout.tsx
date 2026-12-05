@@ -92,6 +92,23 @@ export default function RootLayout({
           }}
         />
 
+        {/* En-tête EMPIRE BUSINESS — logo sur chaque page du site
+            (Kelsie, 5 déc. 05:07). Logo : /empire-business-logo-crown.png
+            (1536x1024, fond transparent, emblème couronne — « encore mieux »
+            selon Kelsie). Couleurs du site : noir / rouge vif #E8112D / argent. */}
+        <header className="bg-white border-b-2 border-[#E8112D] px-4 sm:px-6 py-3 flex items-center gap-3">
+          <img
+            src="/empire-business-logo-crown.png"
+            alt="EMPIRE BUSINESS logo"
+            width={1536}
+            height={1024}
+            className="h-12 w-auto object-contain"
+          />
+          <span className="text-xl font-extrabold tracking-wide text-slate-950">
+            EMPIRE <span className="text-[#E8112D]">BUSINESS</span>
+          </span>
+        </header>
+
         {/* Un seul Provider global propre pour l'état de l'application */}
         <AppProvider>
           {children}
