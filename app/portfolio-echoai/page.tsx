@@ -188,7 +188,7 @@ export default function PortfolioEchoai() {
 
       {/* THE TEMPLATES */}
       <section className="space-y-6">
-        <h2 className="text-2xl font-extrabold text-slate-900 px-1">
+        <h2 className="text-2xl font-extrabold text-white px-1">
           The templates
         </h2>
         <div className="grid gap-6 sm:grid-cols-2">
