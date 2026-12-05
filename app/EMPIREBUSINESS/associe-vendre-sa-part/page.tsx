@@ -1,7 +1,7 @@
 /*
   INFO PAGE — EMPIRE BUSINESS (pour Gemini)
-  Page : /empirebusiness/associe-vendre-sa-part
-  URL : https://echosai.ca/empirebusiness/associe-vendre-sa-part
+  Page : /EMPIREBUSINESS/associe-vendre-sa-part
+  URL : https://echosai.ca/EMPIREBUSINESS/associe-vendre-sa-part
   Titre : Ton associé veut vendre sa part et tu n'as pas l'argent pour la racheter — voici comment ne pas te faire avoir
   Image de fond : spotted-entreprise-fond.png
   Image de fond (dossier) : public/spotted-entreprise-fond.png
@@ -22,7 +22,7 @@ export const metadata = {
       "Ton associé veut vendre sa part et tu n'as pas l'argent pour la racheter — voici comment ne pas te faire avoir",
     description:
       "Ton associé veut partir et te vendre sa moitié au prix qu'il a trouvé sur Google. Voici comment faire évaluer ton entreprise pour vrai, payer en plusieurs fois, et mettre ça par écrit.",
-    url: "https://echosai.ca/empirebusiness/associe-vendre-sa-part",
+    url: "https://echosai.ca/EMPIREBUSINESS/associe-vendre-sa-part",
     siteName: "EMPIRE BUSINESS",
     images: [
       {
@@ -232,7 +232,7 @@ export default function AssocieVendreSaPart() {
         <ul className="space-y-2">
           <li>
             <Link
-              href="/empirebusiness/revenus-en-chute"
+              href="/EMPIREBUSINESS/revenus-en-chute"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton resto ou ton gym a perdu la moitié de ses revenus ? →
@@ -240,7 +240,7 @@ export default function AssocieVendreSaPart() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/vente-entreprise-non-payee"
+              href="/EMPIREBUSINESS/vente-entreprise-non-payee"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu as vendu ton entreprise et les acheteurs ne paient plus ? →
@@ -248,7 +248,7 @@ export default function AssocieVendreSaPart() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/impots-6-ans-arc"
+              href="/EMPIREBUSINESS/impots-6-ans-arc"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu n&apos;as pas déclaré tes impôts depuis 6 ans ? →
@@ -256,7 +256,7 @@ export default function AssocieVendreSaPart() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/bmo-frais-compte"
+              href="/EMPIREBUSINESS/bmo-frais-compte"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               BMO veut 7 000 $ bloqués sinon 30,95 $ par mois →
@@ -264,7 +264,7 @@ export default function AssocieVendreSaPart() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/facture-net90"
+              href="/EMPIREBUSINESS/facture-net90"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton gros client vient de passer à Net90 — ta facture attend 60
@@ -274,7 +274,7 @@ export default function AssocieVendreSaPart() {
         </ul>
         <p className="pt-2">
           <Link
-            href="/empirebusiness/presentation"
+            href="/EMPIREBUSINESS/presentation"
             className="text-zinc-300 font-semibold hover:underline"
           >
             ← Retour à EMPIRE BUSINESS

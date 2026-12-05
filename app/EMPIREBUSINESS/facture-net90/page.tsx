@@ -1,7 +1,7 @@
 /*
   INFO PAGE — EMPIRE BUSINESS (pour Gemini)
-  Page : /empirebusiness/facture-net90
-  URL : https://echosai.ca/empirebusiness/facture-net90
+  Page : /EMPIREBUSINESS/facture-net90
+  URL : https://echosai.ca/EMPIREBUSINESS/facture-net90
   Titre : Ton gros client vient de passer à Net90 — ta facture de 60 000 $ attend 60 jours de plus. Voici comment te faire payer quand même.
   Image de fond : spotted-entreprise-fond.png
   Image de fond (dossier) : public/spotted-entreprise-fond.png
@@ -22,7 +22,7 @@ export const metadata = {
       "Ton gros client vient de passer à Net90 — ta facture de 60 000 $ attend 60 jours de plus. Voici comment te faire payer quand même.",
     description:
       "Ton gros client te payait dans 30 jours, il vient de passer à 90 jours — même pour les factures déjà envoyées. Voici comment te faire payer quand même, sans attendre 3 mois.",
-    url: "https://echosai.ca/empirebusiness/facture-net90",
+    url: "https://echosai.ca/EMPIREBUSINESS/facture-net90",
     siteName: "EMPIRE BUSINESS",
     images: [
       {
@@ -219,7 +219,7 @@ export default function ClientNet90Facture() {
         <ul className="space-y-2">
           <li>
             <Link
-              href="/empirebusiness/bmo-frais-compte"
+              href="/EMPIREBUSINESS/bmo-frais-compte"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               BMO veut 7 000 $ bloqués sinon 30,95 $ par mois →
@@ -227,7 +227,7 @@ export default function ClientNet90Facture() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/site-web-poursuites"
+              href="/EMPIREBUSINESS/site-web-poursuites"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Un cabinet a poursuivi 155 sites web en 1 an pour 2 détails →
@@ -235,7 +235,7 @@ export default function ClientNet90Facture() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/abonnements-payes-dans-le-vide"
+              href="/EMPIREBUSINESS/abonnements-payes-dans-le-vide"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu payes dans le vide pour des abonnements que tu n’utilises
@@ -244,7 +244,7 @@ export default function ClientNet90Facture() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/abonnements-perso-oublies"
+              href="/EMPIREBUSINESS/abonnements-perso-oublies"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Netflix, Spotify, le gym... tu les payes encore ? →
@@ -252,7 +252,7 @@ export default function ClientNet90Facture() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/ou-passe-ton-argent"
+              href="/EMPIREBUSINESS/ou-passe-ton-argent"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu sais pas où passe ton argent chaque mois ? →
@@ -261,7 +261,7 @@ export default function ClientNet90Facture() {
         </ul>
         <p className="pt-2">
           <Link
-            href="/empirebusiness/presentation"
+            href="/EMPIREBUSINESS/presentation"
             className="text-zinc-300 font-semibold hover:underline"
           >
             ← Retour à EMPIRE BUSINESS

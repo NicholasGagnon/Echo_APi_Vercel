@@ -39,7 +39,7 @@ export default function EmpireBusinessHome() {
         <div className="grid gap-6 md:grid-cols-3">
           {/* 1. Les abonnements que tu payes dans le vide */}
           <Link
-            href="/empirebusiness/abonnements-payes-dans-le-vide"
+            href="/EMPIREBUSINESS/abonnements-payes-dans-le-vide"
             className="group bg-black rounded-xl border border-zinc-800 p-5 shadow-sm hover:border-[#E8112D] transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -61,7 +61,7 @@ export default function EmpireBusinessHome() {
 
           {/* 2. Netflix, Spotify, le gym... tu les payes encore ? */}
           <Link
-            href="/empirebusiness/abonnements-perso-oublies"
+            href="/EMPIREBUSINESS/abonnements-perso-oublies"
             className="group bg-black rounded-xl border border-zinc-800 p-5 shadow-sm hover:border-[#E8112D] transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -83,7 +83,7 @@ export default function EmpireBusinessHome() {
 
           {/* 3. Tu sais pas où passe ton argent chaque mois ? */}
           <Link
-            href="/empirebusiness/ou-passe-ton-argent"
+            href="/EMPIREBUSINESS/ou-passe-ton-argent"
             className="group bg-black rounded-xl border border-zinc-800 p-5 shadow-sm hover:border-[#E8112D] transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -112,7 +112,7 @@ export default function EmpireBusinessHome() {
         <div className="grid gap-6 md:grid-cols-3">
           {/* 4. BMO veut 7 000 $ bloqués */}
           <Link
-            href="/empirebusiness/bmo-frais-compte"
+            href="/EMPIREBUSINESS/bmo-frais-compte"
             className="group bg-black rounded-xl border border-zinc-800 p-5 shadow-sm hover:border-[#E8112D] transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -134,7 +134,7 @@ export default function EmpireBusinessHome() {
 
           {/* 5. Ton gros client vient de passer à Net90 */}
           <Link
-            href="/empirebusiness/facture-net90"
+            href="/EMPIREBUSINESS/facture-net90"
             className="group bg-black rounded-xl border border-zinc-800 p-5 shadow-sm hover:border-[#E8112D] transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -156,7 +156,7 @@ export default function EmpireBusinessHome() {
 
           {/* 6. Un cabinet a poursuivi 155 sites web */}
           <Link
-            href="/empirebusiness/site-web-poursuites"
+            href="/EMPIREBUSINESS/site-web-poursuites"
             className="group bg-black rounded-xl border border-zinc-800 p-5 shadow-sm hover:border-[#E8112D] transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -187,7 +187,7 @@ export default function EmpireBusinessHome() {
         <div className="grid gap-6 md:grid-cols-3">
           {/* 7. Ton associé veut vendre sa part */}
           <Link
-            href="/empirebusiness/associe-vendre-sa-part"
+            href="/EMPIREBUSINESS/associe-vendre-sa-part"
             className="group bg-black rounded-xl border border-zinc-800 p-5 shadow-sm hover:border-[#E8112D] transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -210,7 +210,7 @@ export default function EmpireBusinessHome() {
 
           {/* 8. Ton resto ou ton gym a perdu la moitié de ses revenus */}
           <Link
-            href="/empirebusiness/revenus-en-chute"
+            href="/EMPIREBUSINESS/revenus-en-chute"
             className="group bg-black rounded-xl border border-zinc-800 p-5 shadow-sm hover:border-[#E8112D] transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -232,7 +232,7 @@ export default function EmpireBusinessHome() {
 
           {/* 9. Tu as vendu ton entreprise et les acheteurs ne paient plus */}
           <Link
-            href="/empirebusiness/vente-entreprise-non-payee"
+            href="/EMPIREBUSINESS/vente-entreprise-non-payee"
             className="group bg-black rounded-xl border border-zinc-800 p-5 shadow-sm hover:border-[#E8112D] transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -254,7 +254,7 @@ export default function EmpireBusinessHome() {
 
           {/* 10. Tu n'as pas déclaré tes impôts depuis 6 ans */}
           <Link
-            href="/empirebusiness/impots-6-ans-arc"
+            href="/EMPIREBUSINESS/impots-6-ans-arc"
             className="group bg-black rounded-xl border border-zinc-800 p-5 shadow-sm hover:border-[#E8112D] transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -285,7 +285,7 @@ export default function EmpireBusinessHome() {
         <div className="grid gap-6 md:grid-cols-3">
           {/* 11. Annuler un outil à 300 $ pour le refaire à 8 000 $ */}
           <Link
-            href="/empirebusiness/300-vs-8000-refaire-soi-meme"
+            href="/EMPIREBUSINESS/300-vs-8000-refaire-soi-meme"
             className="group bg-black rounded-xl border border-zinc-800 p-5 shadow-sm hover:border-[#E8112D] transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -308,7 +308,7 @@ export default function EmpireBusinessHome() {
 
           {/* 12. Ton client a reçu sa commande et la banque a repris tes 2 400 $ */}
           <Link
-            href="/empirebusiness/chargeback-preuve-livraison"
+            href="/EMPIREBUSINESS/chargeback-preuve-livraison"
             className="group bg-black rounded-xl border border-zinc-800 p-5 shadow-sm hover:border-[#E8112D] transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -331,7 +331,7 @@ export default function EmpireBusinessHome() {
 
           {/* 13. QuickBooks te coûte 110 $ par mois, la 6e personne te fait passer à 220 $ */}
           <Link
-            href="/empirebusiness/quickbooks-plan-trop-cher"
+            href="/EMPIREBUSINESS/quickbooks-plan-trop-cher"
             className="group bg-black rounded-xl border border-zinc-800 p-5 shadow-sm hover:border-[#E8112D] transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -363,7 +363,7 @@ export default function EmpireBusinessHome() {
         <div className="grid gap-6 md:grid-cols-3">
           {/* 14. Ton commerce est #1 sur Google, mais ChatGPT ne connaît même pas ton nom */}
           <Link
-            href="/empirebusiness/invisible-chatgpt"
+            href="/EMPIREBUSINESS/invisible-chatgpt"
             className="group bg-black rounded-xl border border-zinc-800 p-5 shadow-sm hover:border-[#E8112D] transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -386,7 +386,7 @@ export default function EmpireBusinessHome() {
 
           {/* 15. Cursor t'a facturé 2 799 $ malgré ta limite de 1 000 $, puis 2 244 $ une deuxième fois */}
           <Link
-            href="/empirebusiness/facture-ia-cursor"
+            href="/EMPIREBUSINESS/facture-ia-cursor"
             className="group bg-black rounded-xl border border-zinc-800 p-5 shadow-sm hover:border-[#E8112D] transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -409,7 +409,7 @@ export default function EmpireBusinessHome() {
 
           {/* 16. La mise à jour de Windows 11 a tué ton imprimante */}
           <Link
-            href="/empirebusiness/windows-11-impression"
+            href="/EMPIREBUSINESS/windows-11-impression"
             className="group bg-black rounded-xl border border-zinc-800 p-5 shadow-sm hover:border-[#E8112D] transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -440,7 +440,7 @@ export default function EmpireBusinessHome() {
         <div className="grid gap-6 md:grid-cols-3">
           {/* 17. Wealthsimple coupe tes intérêts de moitié et met fin à tes récompenses */}
           <Link
-            href="/empirebusiness/wealthsimple-fin-recompenses"
+            href="/EMPIREBUSINESS/wealthsimple-fin-recompenses"
             className="group bg-black rounded-xl border border-zinc-800 p-5 shadow-sm hover:border-[#E8112D] transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -463,7 +463,7 @@ export default function EmpireBusinessHome() {
 
           {/* 18. Shopify a retiré 3 800 applis en une nuit */}
           <Link
-            href="/empirebusiness/shopify-3800-applis-retirees"
+            href="/EMPIREBUSINESS/shopify-3800-applis-retirees"
             className="group bg-black rounded-xl border border-zinc-800 p-5 shadow-sm hover:border-[#E8112D] transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -485,7 +485,7 @@ export default function EmpireBusinessHome() {
 
           {/* 19. Copilot peut modifier tes fichiers sans te le demander */}
           <Link
-            href="/empirebusiness/copilot-modifie-fichiers"
+            href="/EMPIREBUSINESS/copilot-modifie-fichiers"
             className="group bg-black rounded-xl border border-zinc-800 p-5 shadow-sm hover:border-[#E8112D] transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -516,7 +516,7 @@ export default function EmpireBusinessHome() {
         <div className="grid gap-6 md:grid-cols-3">
           {/* 20. Microsoft veut breveter une IA qui réécrit les paroles en direct */}
           <Link
-            href="/empirebusiness/microsoft-ia-reecrit-direct"
+            href="/EMPIREBUSINESS/microsoft-ia-reecrit-direct"
             className="group bg-black rounded-xl border border-zinc-800 p-5 shadow-sm hover:border-[#E8112D] transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -539,7 +539,7 @@ export default function EmpireBusinessHome() {
 
           {/* 21. 2 avis Google après 40 ans d'entreprise */}
           <Link
-            href="/empirebusiness/avis-google-2-avis-40-ans"
+            href="/EMPIREBUSINESS/avis-google-2-avis-40-ans"
             className="group bg-black rounded-xl border border-zinc-800 p-5 shadow-sm hover:border-[#E8112D] transition flex flex-col justify-between"
           >
             <div className="space-y-3">
@@ -560,7 +560,7 @@ export default function EmpireBusinessHome() {
 
           {/* 22. GoDaddy a changé ton plan SSL sans te le dire */}
           <Link
-            href="/empirebusiness/godaddy-ssl-change-silencieux"
+            href="/EMPIREBUSINESS/godaddy-ssl-change-silencieux"
             className="group bg-black rounded-xl border border-zinc-800 p-5 shadow-sm hover:border-[#E8112D] transition flex flex-col justify-between"
           >
             <div className="space-y-3">

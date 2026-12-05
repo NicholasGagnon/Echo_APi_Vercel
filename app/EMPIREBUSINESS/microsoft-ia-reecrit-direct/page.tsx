@@ -1,7 +1,7 @@
 /*
   INFO PAGE — EMPIRE BUSINESS (vague 7, post #20)
-  Page : /empirebusiness/microsoft-ia-reecrit-direct
-  URL : https://echosai.ca/empirebusiness/microsoft-ia-reecrit-direct
+  Page : /EMPIREBUSINESS/microsoft-ia-reecrit-direct
+  URL : https://echosai.ca/EMPIREBUSINESS/microsoft-ia-reecrit-direct
   Titre : Microsoft veut breveter une IA qui réécrit les paroles en direct — même les vidéos en direct pourront mentir
   Preuves (lecture directe dans le navigateur par Carte, 3 déc. 2026) :
   - Demande de brevet Microsoft US 2026/0341309 A1, déposée le 29 avril 2025, publiée le
@@ -47,7 +47,7 @@ export const metadata = {
       "Microsoft veut breveter une IA qui réécrit les paroles en direct — même les vidéos en direct pourront mentir",
     description:
       "Microsoft vient de breveter une IA qui peut changer ce que dit quelqu'un en direct — et lui faire bouger les lèvres comme s'il l'avait vraiment dit. Voici comment repérer une vidéo truquée avant de la croire.",
-    url: "https://echosai.ca/empirebusiness/microsoft-ia-reecrit-direct",
+    url: "https://echosai.ca/EMPIREBUSINESS/microsoft-ia-reecrit-direct",
     siteName: "EMPIRE BUSINESS",
     images: [
       {
@@ -305,7 +305,7 @@ export default function MicrosoftIaReecritDirect() {
         <ul className="space-y-2">
           <li>
             <Link
-              href="/empirebusiness/avis-google-2-avis-40-ans"
+              href="/EMPIREBUSINESS/avis-google-2-avis-40-ans"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               2 avis Google après 40 ans d&apos;entreprise — voici comment
@@ -314,7 +314,7 @@ export default function MicrosoftIaReecritDirect() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/godaddy-ssl-change-silencieux"
+              href="/EMPIREBUSINESS/godaddy-ssl-change-silencieux"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton site est hors ligne — et tu n&apos;as rien touché →
@@ -322,7 +322,7 @@ export default function MicrosoftIaReecritDirect() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/wealthsimple-fin-recompenses"
+              href="/EMPIREBUSINESS/wealthsimple-fin-recompenses"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Wealthsimple coupe tes intérêts de moitié et met fin à tes
@@ -331,7 +331,7 @@ export default function MicrosoftIaReecritDirect() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/shopify-3800-applis-retirees"
+              href="/EMPIREBUSINESS/shopify-3800-applis-retirees"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Shopify a retiré 3 800 applis en une nuit — la tienne peut
@@ -340,7 +340,7 @@ export default function MicrosoftIaReecritDirect() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/invisible-chatgpt"
+              href="/EMPIREBUSINESS/invisible-chatgpt"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton commerce est #1 sur Google, mais ChatGPT ne connaît même
@@ -350,7 +350,7 @@ export default function MicrosoftIaReecritDirect() {
         </ul>
         <p className="pt-2">
           <Link
-            href="/empirebusiness/presentation"
+            href="/EMPIREBUSINESS/presentation"
             className="text-zinc-300 font-semibold hover:underline"
           >
             ← Retour à EMPIRE BUSINESS

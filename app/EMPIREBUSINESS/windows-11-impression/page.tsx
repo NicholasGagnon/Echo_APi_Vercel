@@ -1,7 +1,7 @@
 /*
   INFO PAGE — EMPIRE BUSINESS (vague 5, post #16)
-  Page : /empirebusiness/windows-11-impression
-  URL : https://echosai.ca/empirebusiness/windows-11-impression
+  Page : /EMPIREBUSINESS/windows-11-impression
+  URL : https://echosai.ca/EMPIREBUSINESS/windows-11-impression
   Titre : La mise à jour de Windows 11 a tué ton imprimante — voici comment réparer ça
   Preuve Reddit (lecture directe dans le navigateur par Carte, agent principal, 1er déc. 2026 au soir ;
   le sous-agent qui a construit le lot n'a pas pu relire Reddit — domaine bloqué pour browser.open dans sa session) :
@@ -48,7 +48,7 @@ export const metadata = {
       "La mise à jour de Windows 11 a tué ton imprimante — voici comment réparer ça",
     description:
       "La mise à jour de Windows 11 a tué ton imprimante. Plus rien n'imprime, et le problème vient de la mise à jour elle-même. Voici comment réparer ça.",
-    url: "https://echosai.ca/empirebusiness/windows-11-impression",
+    url: "https://echosai.ca/EMPIREBUSINESS/windows-11-impression",
     siteName: "EMPIRE BUSINESS",
     images: [
       {
@@ -264,7 +264,7 @@ export default function Windows11Impression() {
         <ul className="space-y-2">
           <li>
             <Link
-              href="/empirebusiness/invisible-chatgpt"
+              href="/EMPIREBUSINESS/invisible-chatgpt"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton commerce est #1 sur Google, mais ChatGPT ne connaît même
@@ -273,7 +273,7 @@ export default function Windows11Impression() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/facture-ia-cursor"
+              href="/EMPIREBUSINESS/facture-ia-cursor"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Cursor t&apos;a facturé 2 799 $ malgré ta limite de 1 000 $,
@@ -282,7 +282,7 @@ export default function Windows11Impression() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/site-web-poursuites"
+              href="/EMPIREBUSINESS/site-web-poursuites"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Un seul cabinet a poursuivi 155 entreprises parce que leurs
@@ -291,7 +291,7 @@ export default function Windows11Impression() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/quickbooks-plan-trop-cher"
+              href="/EMPIREBUSINESS/quickbooks-plan-trop-cher"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               QuickBooks te coûte 110 $ par mois, la 6e personne te fait
@@ -300,7 +300,7 @@ export default function Windows11Impression() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/facture-net90"
+              href="/EMPIREBUSINESS/facture-net90"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton gros client vient de passer à Net90 — ta facture attend 60
@@ -310,7 +310,7 @@ export default function Windows11Impression() {
         </ul>
         <p className="pt-2">
           <Link
-            href="/empirebusiness/presentation"
+            href="/EMPIREBUSINESS/presentation"
             className="text-zinc-300 font-semibold hover:underline"
           >
             ← Retour à EMPIRE BUSINESS

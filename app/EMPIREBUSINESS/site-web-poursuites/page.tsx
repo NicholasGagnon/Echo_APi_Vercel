@@ -1,7 +1,7 @@
 /*
   INFO PAGE — EMPIRE BUSINESS (pour Gemini)
-  Page : /empirebusiness/site-web-poursuites
-  URL : https://echosai.ca/empirebusiness/site-web-poursuites
+  Page : /EMPIREBUSINESS/site-web-poursuites
+  URL : https://echosai.ca/EMPIREBUSINESS/site-web-poursuites
   Titre : Un cabinet a poursuivi 155 sites web en 1 an pour 2 détails — voici comment vérifier le tien
   Image de fond : spotted-entreprise-fond.png
   Image de fond (dossier) : public/spotted-entreprise-fond.png
@@ -22,7 +22,7 @@ export const metadata = {
       "Un cabinet a poursuivi 155 sites web en 1 an pour 2 détails — voici comment vérifier le tien",
     description:
       "Un seul cabinet a poursuivi 155 sites web en 1 an, toujours pour les 2 mêmes détails. Voici comment vérifier le tien gratuitement, avant que ça t'arrive.",
-    url: "https://echosai.ca/empirebusiness/site-web-poursuites",
+    url: "https://echosai.ca/EMPIREBUSINESS/site-web-poursuites",
     siteName: "EMPIRE BUSINESS",
     images: [
       {
@@ -238,7 +238,7 @@ export default function SiteWebPoursuites() {
         <ul className="space-y-2">
           <li>
             <Link
-              href="/empirebusiness/bmo-frais-compte"
+              href="/EMPIREBUSINESS/bmo-frais-compte"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               BMO veut 7 000 $ bloqués sinon 30,95 $ par mois →
@@ -246,7 +246,7 @@ export default function SiteWebPoursuites() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/facture-net90"
+              href="/EMPIREBUSINESS/facture-net90"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton gros client vient de passer à Net90 — ta facture attend 60
@@ -255,7 +255,7 @@ export default function SiteWebPoursuites() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/abonnements-payes-dans-le-vide"
+              href="/EMPIREBUSINESS/abonnements-payes-dans-le-vide"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu payes dans le vide pour des abonnements que tu n’utilises
@@ -264,7 +264,7 @@ export default function SiteWebPoursuites() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/abonnements-perso-oublies"
+              href="/EMPIREBUSINESS/abonnements-perso-oublies"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Netflix, Spotify, le gym... tu les payes encore ? →
@@ -272,7 +272,7 @@ export default function SiteWebPoursuites() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/ou-passe-ton-argent"
+              href="/EMPIREBUSINESS/ou-passe-ton-argent"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu sais pas où passe ton argent chaque mois ? →
@@ -281,7 +281,7 @@ export default function SiteWebPoursuites() {
         </ul>
         <p className="pt-2">
           <Link
-            href="/empirebusiness/presentation"
+            href="/EMPIREBUSINESS/presentation"
             className="text-zinc-300 font-semibold hover:underline"
           >
             ← Retour à EMPIRE BUSINESS

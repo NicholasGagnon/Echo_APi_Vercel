@@ -1,7 +1,7 @@
 /*
   INFO PAGE — EMPIRE BUSINESS (vague 4, post #12)
-  Page : /empirebusiness/chargeback-preuve-livraison
-  URL : https://echosai.ca/empirebusiness/chargeback-preuve-livraison
+  Page : /EMPIREBUSINESS/chargeback-preuve-livraison
+  URL : https://echosai.ca/EMPIREBUSINESS/chargeback-preuve-livraison
   Titre : Ton client a reçu sa commande et la banque a quand même repris tes 2 400 $ — voici comment te protéger
   Preuve Reddit (lecture directe dans le navigateur, 1er déc. 2026) :
   - Fil principal : r/smallbusiness, u/Plus-Listen-1356, 22 oct. 2026, 339 votes
@@ -36,7 +36,7 @@ export const metadata = {
       "Ton client a reçu sa commande et la banque a quand même repris tes 2 400 $ — voici comment te protéger",
     description:
       "Tu as livré, le client a signé pour la livraison, et la banque a quand même repris ton argent pour le lui redonner — même avec ta preuve signée. Voici comment te protéger.",
-    url: "https://echosai.ca/empirebusiness/chargeback-preuve-livraison",
+    url: "https://echosai.ca/EMPIREBUSINESS/chargeback-preuve-livraison",
     siteName: "EMPIRE BUSINESS",
     images: [
       {
@@ -295,7 +295,7 @@ export default function ChargebackPreuveLivraison() {
         <ul className="space-y-2">
           <li>
             <Link
-              href="/empirebusiness/300-vs-8000-refaire-soi-meme"
+              href="/EMPIREBUSINESS/300-vs-8000-refaire-soi-meme"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Annuler un outil à 300 $ par mois pour le refaire à 8 000 $ par
@@ -304,7 +304,7 @@ export default function ChargebackPreuveLivraison() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/quickbooks-plan-trop-cher"
+              href="/EMPIREBUSINESS/quickbooks-plan-trop-cher"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               QuickBooks te coûte 110 $ par mois, la 6e personne te fait
@@ -313,7 +313,7 @@ export default function ChargebackPreuveLivraison() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/vente-entreprise-non-payee"
+              href="/EMPIREBUSINESS/vente-entreprise-non-payee"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu as vendu ton entreprise et les acheteurs ne paient plus ? →
@@ -321,7 +321,7 @@ export default function ChargebackPreuveLivraison() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/facture-net90"
+              href="/EMPIREBUSINESS/facture-net90"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton gros client vient de passer à Net90 — ta facture attend 60
@@ -330,7 +330,7 @@ export default function ChargebackPreuveLivraison() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/abonnements-payes-dans-le-vide"
+              href="/EMPIREBUSINESS/abonnements-payes-dans-le-vide"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu payes dans le vide pour des abonnements que tu n’utilises
@@ -340,7 +340,7 @@ export default function ChargebackPreuveLivraison() {
         </ul>
         <p className="pt-2">
           <Link
-            href="/empirebusiness/presentation"
+            href="/EMPIREBUSINESS/presentation"
             className="text-zinc-300 font-semibold hover:underline"
           >
             ← Retour à EMPIRE BUSINESS

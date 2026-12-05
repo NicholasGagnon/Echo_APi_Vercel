@@ -1,7 +1,7 @@
 /*
   INFO PAGE — EMPIRE BUSINESS (vague 7, post #21)
-  Page : /empirebusiness/avis-google-2-avis-40-ans
-  URL : https://echosai.ca/empirebusiness/avis-google-2-avis-40-ans
+  Page : /EMPIREBUSINESS/avis-google-2-avis-40-ans
+  URL : https://echosai.ca/EMPIREBUSINESS/avis-google-2-avis-40-ans
   Titre : 2 avis Google après 40 ans d'entreprise — voici comment récolter des avis sans courir après tes clients
   Préparé par Carte le 4 déc. 2026.
   Preuves (lecture directe dans le navigateur par Carte, 1er déc. 2026 — reprise
@@ -58,7 +58,7 @@ export const metadata = {
       "2 avis Google après 40 ans d'entreprise — voici comment récolter des avis sans courir après tes clients",
     description:
       "Ton entreprise existe depuis 40 ans, tout le monde te connaît dans ton coin… et tu as 2 avis Google. Voici comment récolter des avis sans courir après tes clients.",
-    url: "https://echosai.ca/empirebusiness/avis-google-2-avis-40-ans",
+    url: "https://echosai.ca/EMPIREBUSINESS/avis-google-2-avis-40-ans",
     siteName: "EMPIRE BUSINESS",
     images: [
       {
@@ -302,7 +302,7 @@ export default function AvisGoogle2Avis40Ans() {
         <ul className="space-y-2">
           <li>
             <Link
-              href="/empirebusiness/microsoft-ia-reecrit-direct"
+              href="/EMPIREBUSINESS/microsoft-ia-reecrit-direct"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Microsoft veut breveter une IA qui réécrit les paroles en
@@ -311,7 +311,7 @@ export default function AvisGoogle2Avis40Ans() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/godaddy-ssl-change-silencieux"
+              href="/EMPIREBUSINESS/godaddy-ssl-change-silencieux"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton site est hors ligne — et tu n&apos;as rien touché →
@@ -319,7 +319,7 @@ export default function AvisGoogle2Avis40Ans() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/wealthsimple-fin-recompenses"
+              href="/EMPIREBUSINESS/wealthsimple-fin-recompenses"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Wealthsimple coupe tes intérêts de moitié et met fin à tes
@@ -328,7 +328,7 @@ export default function AvisGoogle2Avis40Ans() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/shopify-3800-applis-retirees"
+              href="/EMPIREBUSINESS/shopify-3800-applis-retirees"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Shopify a retiré 3 800 applis en une nuit — la tienne peut
@@ -337,7 +337,7 @@ export default function AvisGoogle2Avis40Ans() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/invisible-chatgpt"
+              href="/EMPIREBUSINESS/invisible-chatgpt"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton commerce est #1 sur Google, mais ChatGPT ne connaît même
@@ -347,7 +347,7 @@ export default function AvisGoogle2Avis40Ans() {
         </ul>
         <p className="pt-2">
           <Link
-            href="/empirebusiness/presentation"
+            href="/EMPIREBUSINESS/presentation"
             className="text-zinc-300 font-semibold hover:underline"
           >
             ← Retour à EMPIRE BUSINESS

@@ -1,7 +1,7 @@
 /*
   INFO PAGE — EMPIRE BUSINESS (vague 5, post #15)
-  Page : /empirebusiness/facture-ia-cursor
-  URL : https://echosai.ca/empirebusiness/facture-ia-cursor
+  Page : /EMPIREBUSINESS/facture-ia-cursor
+  URL : https://echosai.ca/EMPIREBUSINESS/facture-ia-cursor
   Titre : Cursor t'a facturé 2 799 $ malgré ta limite de 1 000 $, puis 2 244 $ une deuxième fois — voici comment ne plus jamais te faire avoir
   Preuve Reddit (lecture directe dans le navigateur par Carte, agent principal, 1er déc. 2026 au soir ;
   le sous-agent qui a construit le lot n'a pas pu relire Reddit — domaine bloqué pour browser.open dans sa session) :
@@ -45,7 +45,7 @@ export const metadata = {
       "Cursor t'a facturé 2 799 $ malgré ta limite de 1 000 $, puis 2 244 $ une deuxième fois — voici comment ne plus jamais te faire avoir",
     description:
       "Tu as mis une limite de 1 000 $ sur ton outil IA. Il t'a facturé 2 799 $. Il t'a remboursé 1 799 $... puis il t'a facturé 2 244 $ une deuxième fois, pour la même utilisation. Voici comment ne plus jamais te faire avoir.",
-    url: "https://echosai.ca/empirebusiness/facture-ia-cursor",
+    url: "https://echosai.ca/EMPIREBUSINESS/facture-ia-cursor",
     siteName: "EMPIRE BUSINESS",
     images: [
       {
@@ -266,7 +266,7 @@ export default function FactureIaCursor() {
         <ul className="space-y-2">
           <li>
             <Link
-              href="/empirebusiness/invisible-chatgpt"
+              href="/EMPIREBUSINESS/invisible-chatgpt"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton commerce est #1 sur Google, mais ChatGPT ne connaît même
@@ -275,7 +275,7 @@ export default function FactureIaCursor() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/windows-11-impression"
+              href="/EMPIREBUSINESS/windows-11-impression"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               La mise à jour de Windows 11 a tué ton imprimante →
@@ -283,7 +283,7 @@ export default function FactureIaCursor() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/quickbooks-plan-trop-cher"
+              href="/EMPIREBUSINESS/quickbooks-plan-trop-cher"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               QuickBooks te coûte 110 $ par mois, la 6e personne te fait
@@ -292,7 +292,7 @@ export default function FactureIaCursor() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/300-vs-8000-refaire-soi-meme"
+              href="/EMPIREBUSINESS/300-vs-8000-refaire-soi-meme"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Annuler un outil à 300 $ par mois pour le refaire à 8 000 $ par
@@ -301,7 +301,7 @@ export default function FactureIaCursor() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/abonnements-payes-dans-le-vide"
+              href="/EMPIREBUSINESS/abonnements-payes-dans-le-vide"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu payes dans le vide pour des abonnements que tu n’utilises
@@ -311,7 +311,7 @@ export default function FactureIaCursor() {
         </ul>
         <p className="pt-2">
           <Link
-            href="/empirebusiness/presentation"
+            href="/EMPIREBUSINESS/presentation"
             className="text-zinc-300 font-semibold hover:underline"
           >
             ← Retour à EMPIRE BUSINESS

@@ -1,7 +1,7 @@
 /*
   INFO PAGE — EMPIRE BUSINESS (pour Gemini)
-  Page : /empirebusiness/ou-passe-ton-argent
-  URL : https://echosai.ca/empirebusiness/ou-passe-ton-argent
+  Page : /EMPIREBUSINESS/ou-passe-ton-argent
+  URL : https://echosai.ca/EMPIREBUSINESS/ou-passe-ton-argent
   Titre : Tu sais pas où passe ton argent chaque mois ?
   Image de fond : spotted-entreprise-fond.png
   Image de fond (dossier) : public/spotted-entreprise-fond.png
@@ -21,7 +21,7 @@ export const metadata = {
     title: "Tu sais pas où passe ton argent chaque mois ?",
     description:
       "Ton argent disparaît chaque mois sans que tu saches où il va ? YNAB, l’app la plus recommandée par les Canadiens, avec un essai gratuit de 34 jours.",
-    url: "https://echosai.ca/empirebusiness/ou-passe-ton-argent",
+    url: "https://echosai.ca/EMPIREBUSINESS/ou-passe-ton-argent",
     siteName: "EMPIRE BUSINESS",
     images: [
       {
@@ -191,7 +191,7 @@ export default function OuPasseTonArgent() {
         <ul className="space-y-2">
           <li>
             <Link
-              href="/empirebusiness/abonnements-payes-dans-le-vide"
+              href="/EMPIREBUSINESS/abonnements-payes-dans-le-vide"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu payes dans le vide pour des abonnements que tu n’utilises
@@ -200,7 +200,7 @@ export default function OuPasseTonArgent() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/abonnements-perso-oublies"
+              href="/EMPIREBUSINESS/abonnements-perso-oublies"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Netflix, Spotify, le gym... tu les payes encore ? →
@@ -209,7 +209,7 @@ export default function OuPasseTonArgent() {
         </ul>
         <p className="pt-2">
           <Link
-            href="/empirebusiness/presentation"
+            href="/EMPIREBUSINESS/presentation"
             className="text-zinc-300 font-semibold hover:underline"
           >
             ← Retour à EMPIRE BUSINESS

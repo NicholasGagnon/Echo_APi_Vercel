@@ -1,7 +1,7 @@
 /*
   INFO PAGE — EMPIRE BUSINESS (pour Gemini)
-  Page : /empirebusiness/revenus-en-chute
-  URL : https://echosai.ca/empirebusiness/revenus-en-chute
+  Page : /EMPIREBUSINESS/revenus-en-chute
+  URL : https://echosai.ca/EMPIREBUSINESS/revenus-en-chute
   Titre : Ton resto ou ton gym a perdu la moitié de ses revenus — voici comment trouver pourquoi
   Image de fond : spotted-entreprise-fond.png
   Image de fond (dossier) : public/spotted-entreprise-fond.png
@@ -22,7 +22,7 @@ export const metadata = {
       "Ton resto ou ton gym a perdu la moitié de ses revenus — voici comment trouver pourquoi",
     description:
       "Tes revenus ont chuté de moitié depuis l'an dernier, sans raison claire. Voici comment vérifier si tes clients te trouvent encore, demander des avis, et négocier ton loyer.",
-    url: "https://echosai.ca/empirebusiness/revenus-en-chute",
+    url: "https://echosai.ca/EMPIREBUSINESS/revenus-en-chute",
     siteName: "EMPIRE BUSINESS",
     images: [
       {
@@ -238,7 +238,7 @@ export default function RevenusEnChute() {
         <ul className="space-y-2">
           <li>
             <Link
-              href="/empirebusiness/associe-vendre-sa-part"
+              href="/EMPIREBUSINESS/associe-vendre-sa-part"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton associé veut vendre sa part et tu n&apos;as pas
@@ -247,7 +247,7 @@ export default function RevenusEnChute() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/vente-entreprise-non-payee"
+              href="/EMPIREBUSINESS/vente-entreprise-non-payee"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu as vendu ton entreprise et les acheteurs ne paient plus ? →
@@ -255,7 +255,7 @@ export default function RevenusEnChute() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/impots-6-ans-arc"
+              href="/EMPIREBUSINESS/impots-6-ans-arc"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu n&apos;as pas déclaré tes impôts depuis 6 ans ? →
@@ -263,7 +263,7 @@ export default function RevenusEnChute() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/bmo-frais-compte"
+              href="/EMPIREBUSINESS/bmo-frais-compte"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               BMO veut 7 000 $ bloqués sinon 30,95 $ par mois →
@@ -271,7 +271,7 @@ export default function RevenusEnChute() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/site-web-poursuites"
+              href="/EMPIREBUSINESS/site-web-poursuites"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Un cabinet a poursuivi 155 sites web en 1 an pour 2 détails →
@@ -280,7 +280,7 @@ export default function RevenusEnChute() {
         </ul>
         <p className="pt-2">
           <Link
-            href="/empirebusiness/presentation"
+            href="/EMPIREBUSINESS/presentation"
             className="text-zinc-300 font-semibold hover:underline"
           >
             ← Retour à EMPIRE BUSINESS

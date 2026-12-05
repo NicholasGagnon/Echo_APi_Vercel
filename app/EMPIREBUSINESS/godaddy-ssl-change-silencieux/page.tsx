@@ -1,7 +1,7 @@
 /*
   INFO PAGE — EMPIRE BUSINESS (vague 7, post #22)
-  Page : /empirebusiness/godaddy-ssl-change-silencieux
-  URL : https://echosai.ca/empirebusiness/godaddy-ssl-change-silencieux
+  Page : /EMPIREBUSINESS/godaddy-ssl-change-silencieux
+  URL : https://echosai.ca/EMPIREBUSINESS/godaddy-ssl-change-silencieux
   Titre : Ton site est hors ligne — et tu n'as rien touché : ton hébergeur a changé ton plan SSL sans te le dire
   Préparé par Carte le 4 déc. 2026.
   Preuves (lecture directe dans le navigateur par Carte, 2 déc. 2026 — reprise
@@ -52,7 +52,7 @@ export const metadata = {
       "Ton site est hors ligne — et tu n'as rien touché : ton hébergeur a changé ton plan SSL sans te le dire",
     description:
       "Ton certificat SSL a expiré, ton site est hors ligne, et ton hébergeur a ajouté un produit à ton compte sans ta permission. Voici comment remettre ton site en ligne gratuitement, en une heure.",
-    url: "https://echosai.ca/empirebusiness/godaddy-ssl-change-silencieux",
+    url: "https://echosai.ca/EMPIREBUSINESS/godaddy-ssl-change-silencieux",
     siteName: "EMPIRE BUSINESS",
     images: [
       {
@@ -293,7 +293,7 @@ export default function GodaddySslChangeSilencieux() {
         <ul className="space-y-2">
           <li>
             <Link
-              href="/empirebusiness/microsoft-ia-reecrit-direct"
+              href="/EMPIREBUSINESS/microsoft-ia-reecrit-direct"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Microsoft veut breveter une IA qui réécrit les paroles en
@@ -302,7 +302,7 @@ export default function GodaddySslChangeSilencieux() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/avis-google-2-avis-40-ans"
+              href="/EMPIREBUSINESS/avis-google-2-avis-40-ans"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               2 avis Google après 40 ans d&apos;entreprise — voici comment
@@ -311,7 +311,7 @@ export default function GodaddySslChangeSilencieux() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/wealthsimple-fin-recompenses"
+              href="/EMPIREBUSINESS/wealthsimple-fin-recompenses"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Wealthsimple coupe tes intérêts de moitié et met fin à tes
@@ -320,7 +320,7 @@ export default function GodaddySslChangeSilencieux() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/shopify-3800-applis-retirees"
+              href="/EMPIREBUSINESS/shopify-3800-applis-retirees"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Shopify a retiré 3 800 applis en une nuit — la tienne peut
@@ -329,7 +329,7 @@ export default function GodaddySslChangeSilencieux() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/invisible-chatgpt"
+              href="/EMPIREBUSINESS/invisible-chatgpt"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton commerce est #1 sur Google, mais ChatGPT ne connaît même
@@ -339,7 +339,7 @@ export default function GodaddySslChangeSilencieux() {
         </ul>
         <p className="pt-2">
           <Link
-            href="/empirebusiness/presentation"
+            href="/EMPIREBUSINESS/presentation"
             className="text-zinc-300 font-semibold hover:underline"
           >
             ← Retour à EMPIRE BUSINESS

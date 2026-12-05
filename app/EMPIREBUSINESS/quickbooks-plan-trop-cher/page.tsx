@@ -1,7 +1,7 @@
 /*
   INFO PAGE — EMPIRE BUSINESS (vague 4, post #13)
-  Page : /empirebusiness/quickbooks-plan-trop-cher
-  URL : https://echosai.ca/empirebusiness/quickbooks-plan-trop-cher
+  Page : /EMPIREBUSINESS/quickbooks-plan-trop-cher
+  URL : https://echosai.ca/EMPIREBUSINESS/quickbooks-plan-trop-cher
   Titre : QuickBooks te coûte 110 $ par mois, la 6e personne te fait passer à 220 $ — voici comment vérifier si tu peux descendre d'un plan
   Preuve Reddit (lecture directe dans le navigateur, 1er déc. 2026) :
   - Fil : r/QuickBooks, u/mattyrzew, 29 juil. 2026, 72 votes, 77 commentaires —
@@ -44,7 +44,7 @@ export const metadata = {
       "QuickBooks te coûte 110 $ par mois, la 6e personne te fait passer à 220 $ — voici comment vérifier si tu peux descendre d'un plan",
     description:
       "QuickBooks te coûte 110 $ par mois pour 5 personnes, et la 6e personne te fait passer à 220 $. Beaucoup de monde paye le gros plan sans utiliser ce qu'il offre. Voici comment vérifier si tu peux descendre d'un plan.",
-    url: "https://echosai.ca/empirebusiness/quickbooks-plan-trop-cher",
+    url: "https://echosai.ca/EMPIREBUSINESS/quickbooks-plan-trop-cher",
     siteName: "EMPIRE BUSINESS",
     images: [
       {
@@ -298,7 +298,7 @@ export default function QuickbooksPlanTropCher() {
         <ul className="space-y-2">
           <li>
             <Link
-              href="/empirebusiness/chargeback-preuve-livraison"
+              href="/EMPIREBUSINESS/chargeback-preuve-livraison"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton client a reçu sa commande et la banque a repris tes
@@ -307,7 +307,7 @@ export default function QuickbooksPlanTropCher() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/300-vs-8000-refaire-soi-meme"
+              href="/EMPIREBUSINESS/300-vs-8000-refaire-soi-meme"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Annuler un outil à 300 $ par mois pour le refaire à 8 000 $ par
@@ -316,7 +316,7 @@ export default function QuickbooksPlanTropCher() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/abonnements-payes-dans-le-vide"
+              href="/EMPIREBUSINESS/abonnements-payes-dans-le-vide"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu payes dans le vide pour des abonnements que tu n’utilises
@@ -325,7 +325,7 @@ export default function QuickbooksPlanTropCher() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/facture-net90"
+              href="/EMPIREBUSINESS/facture-net90"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton gros client vient de passer à Net90 — ta facture attend 60
@@ -334,7 +334,7 @@ export default function QuickbooksPlanTropCher() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/bmo-frais-compte"
+              href="/EMPIREBUSINESS/bmo-frais-compte"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               BMO veut 7 000 $ bloqués sinon 30,95 $ par mois →
@@ -343,7 +343,7 @@ export default function QuickbooksPlanTropCher() {
         </ul>
         <p className="pt-2">
           <Link
-            href="/empirebusiness/presentation"
+            href="/EMPIREBUSINESS/presentation"
             className="text-zinc-300 font-semibold hover:underline"
           >
             ← Retour à EMPIRE BUSINESS

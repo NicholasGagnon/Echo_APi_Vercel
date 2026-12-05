@@ -1,7 +1,7 @@
 /*
   INFO PAGE — EMPIRE BUSINESS (vague 6, post #18)
-  Page : /empirebusiness/shopify-3800-applis-retirees
-  URL : https://echosai.ca/empirebusiness/shopify-3800-applis-retirees
+  Page : /EMPIREBUSINESS/shopify-3800-applis-retirees
+  URL : https://echosai.ca/EMPIREBUSINESS/shopify-3800-applis-retirees
   Titre : Shopify a retiré 3 800 applis en une nuit — voici comment vérifier les tiennes avant le 15 janvier
   Preuves Reddit (lecture directe dans le navigateur par Carte, agent principal, 2 déc. 2026 au matin ;
   le sous-agent qui a construit le lot n'a pas pu relire Reddit — domaine bloqué pour browser.open dans sa session) :
@@ -57,7 +57,7 @@ export const metadata = {
       "Shopify a retiré 3 800 applis en une nuit — voici comment vérifier les tiennes avant le 15 janvier",
     description:
       "Shopify a retiré 3 800 applis de sa boutique en une nuit. La tienne peut disparaître sans que tu aies rien fait — et elle arrête de marcher le 1er avril. Voici comment vérifier tes applis avant qu'il soit trop tard.",
-    url: "https://echosai.ca/empirebusiness/shopify-3800-applis-retirees",
+    url: "https://echosai.ca/EMPIREBUSINESS/shopify-3800-applis-retirees",
     siteName: "EMPIRE BUSINESS",
     images: [
       {
@@ -317,7 +317,7 @@ export default function Shopify3800ApplisRetirees() {
         <ul className="space-y-2">
           <li>
             <Link
-              href="/empirebusiness/wealthsimple-fin-recompenses"
+              href="/EMPIREBUSINESS/wealthsimple-fin-recompenses"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Wealthsimple coupe tes intérêts de moitié et met fin à tes
@@ -326,7 +326,7 @@ export default function Shopify3800ApplisRetirees() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/copilot-modifie-fichiers"
+              href="/EMPIREBUSINESS/copilot-modifie-fichiers"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Copilot peut modifier tes fichiers sans te le demander →
@@ -334,7 +334,7 @@ export default function Shopify3800ApplisRetirees() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/invisible-chatgpt"
+              href="/EMPIREBUSINESS/invisible-chatgpt"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton commerce est #1 sur Google, mais ChatGPT ne connaît même
@@ -343,7 +343,7 @@ export default function Shopify3800ApplisRetirees() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/facture-ia-cursor"
+              href="/EMPIREBUSINESS/facture-ia-cursor"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Cursor t&apos;a facturé 2 799 $ malgré ta limite de 1 000 $,
@@ -352,7 +352,7 @@ export default function Shopify3800ApplisRetirees() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/windows-11-impression"
+              href="/EMPIREBUSINESS/windows-11-impression"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               La mise à jour de Windows 11 a tué ton imprimante →
@@ -361,7 +361,7 @@ export default function Shopify3800ApplisRetirees() {
         </ul>
         <p className="pt-2">
           <Link
-            href="/empirebusiness/presentation"
+            href="/EMPIREBUSINESS/presentation"
             className="text-zinc-300 font-semibold hover:underline"
           >
             ← Retour à EMPIRE BUSINESS

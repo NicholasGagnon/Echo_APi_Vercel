@@ -1,7 +1,7 @@
 /*
   INFO PAGE — EMPIRE BUSINESS (pour Gemini)
-  Page : /empirebusiness/abonnements-payes-dans-le-vide
-  URL : https://echosai.ca/empirebusiness/abonnements-payes-dans-le-vide
+  Page : /EMPIREBUSINESS/abonnements-payes-dans-le-vide
+  URL : https://echosai.ca/EMPIREBUSINESS/abonnements-payes-dans-le-vide
   Titre : Tu payes dans le vide pour des abonnements que tu n’utilises plus
   Image de fond : spotted-entreprise-fond.png
   Image de fond (dossier) : public/spotted-entreprise-fond.png
@@ -21,7 +21,7 @@ export const metadata = {
     title: "Tu payes dans le vide pour des abonnements que tu n’utilises plus",
     description:
       "23 logiciels, 4 100 $ par mois, presque 50 000 $ par année. La vraie solution, selon Reddit : consolider, pas compter des reçus.",
-    url: "https://echosai.ca/empirebusiness/abonnements-payes-dans-le-vide",
+    url: "https://echosai.ca/EMPIREBUSINESS/abonnements-payes-dans-le-vide",
     siteName: "EMPIRE BUSINESS",
     images: [
       {
@@ -195,7 +195,7 @@ export default function AbonnementsPayesDansLeVide() {
         <ul className="space-y-2">
           <li>
             <Link
-              href="/empirebusiness/abonnements-perso-oublies"
+              href="/EMPIREBUSINESS/abonnements-perso-oublies"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Netflix, Spotify, le gym... tu les payes encore ? →
@@ -203,7 +203,7 @@ export default function AbonnementsPayesDansLeVide() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/ou-passe-ton-argent"
+              href="/EMPIREBUSINESS/ou-passe-ton-argent"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu sais pas où passe ton argent chaque mois ? →
@@ -212,7 +212,7 @@ export default function AbonnementsPayesDansLeVide() {
         </ul>
         <p className="pt-2">
           <Link
-            href="/empirebusiness/presentation"
+            href="/EMPIREBUSINESS/presentation"
             className="text-zinc-300 font-semibold hover:underline"
           >
             ← Retour à EMPIRE BUSINESS

@@ -1,7 +1,7 @@
 /*
   INFO PAGE — EMPIRE BUSINESS (pour Gemini)
-  Page : /empirebusiness/abonnements-perso-oublies
-  URL : https://echosai.ca/empirebusiness/abonnements-perso-oublies
+  Page : /EMPIREBUSINESS/abonnements-perso-oublies
+  URL : https://echosai.ca/EMPIREBUSINESS/abonnements-perso-oublies
   Titre : Netflix, Spotify, le gym... tu les payes encore ?
   Image de fond : spotted-entreprise-fond.png
   Image de fond (dossier) : public/spotted-entreprise-fond.png
@@ -21,7 +21,7 @@ export const metadata = {
     title: "Netflix, Spotify, le gym... tu les payes encore ?",
     description:
       "Netflix, Spotify, le gym... des abonnements que tu payes chaque mois sans t'en rendre compte. Voici ce que les Canadiens utilisent pour les retrouver, avec un essai gratuit de 30 jours.",
-    url: "https://echosai.ca/empirebusiness/abonnements-perso-oublies",
+    url: "https://echosai.ca/EMPIREBUSINESS/abonnements-perso-oublies",
     siteName: "EMPIRE BUSINESS",
     images: [
       {
@@ -194,7 +194,7 @@ export default function AbonnementsPersoOublies() {
         <ul className="space-y-2">
           <li>
             <Link
-              href="/empirebusiness/abonnements-payes-dans-le-vide"
+              href="/EMPIREBUSINESS/abonnements-payes-dans-le-vide"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu payes dans le vide pour des abonnements que tu n'utilises
@@ -203,7 +203,7 @@ export default function AbonnementsPersoOublies() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/ou-passe-ton-argent"
+              href="/EMPIREBUSINESS/ou-passe-ton-argent"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu sais pas où passe ton argent chaque mois ? →
@@ -212,7 +212,7 @@ export default function AbonnementsPersoOublies() {
         </ul>
         <p className="pt-2">
           <Link
-            href="/empirebusiness/presentation"
+            href="/EMPIREBUSINESS/presentation"
             className="text-zinc-300 font-semibold hover:underline"
           >
             ← Retour à EMPIRE BUSINESS

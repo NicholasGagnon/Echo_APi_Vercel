@@ -1,7 +1,7 @@
 /*
   INFO PAGE — EMPIRE BUSINESS (vague 4, post #11)
-  Page : /empirebusiness/300-vs-8000-refaire-soi-meme
-  URL : https://echosai.ca/empirebusiness/300-vs-8000-refaire-soi-meme
+  Page : /EMPIREBUSINESS/300-vs-8000-refaire-soi-meme
+  URL : https://echosai.ca/EMPIREBUSINESS/300-vs-8000-refaire-soi-meme
   Titre : Annuler un outil à 300 $ par mois pour le refaire à 8 000 $ par mois — voici comment calculer le vrai prix avant d'annuler
   VÉRIFICATION AUTREMENT (Kelsie, 1er déc. 18:34 — l'auteur banni ne bloque pas) :
   le fil Reddit d'origine (r/SaaS, u/Aggravating-Form2319, « Customer cancelled
@@ -51,7 +51,7 @@ export const metadata = {
       "Annuler un outil à 300 $ par mois pour le refaire à 8 000 $ par mois — voici comment calculer le vrai prix avant d'annuler",
     description:
       "Un client annule son outil à 300 $ par mois pour le refaire lui-même : 8 000 $ par mois, 3 mois de travail, et le résultat est pire. Voici comment calculer le vrai prix avant d'annuler un outil.",
-    url: "https://echosai.ca/empirebusiness/300-vs-8000-refaire-soi-meme",
+    url: "https://echosai.ca/EMPIREBUSINESS/300-vs-8000-refaire-soi-meme",
     siteName: "EMPIRE BUSINESS",
     images: [
       {
@@ -290,7 +290,7 @@ export default function RefaireSoiMeme300Vs8000() {
         <ul className="space-y-2">
           <li>
             <Link
-              href="/empirebusiness/chargeback-preuve-livraison"
+              href="/EMPIREBUSINESS/chargeback-preuve-livraison"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton client a reçu sa commande et la banque a repris tes
@@ -299,7 +299,7 @@ export default function RefaireSoiMeme300Vs8000() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/quickbooks-plan-trop-cher"
+              href="/EMPIREBUSINESS/quickbooks-plan-trop-cher"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               QuickBooks te coûte 110 $ par mois, la 6e personne te fait
@@ -308,7 +308,7 @@ export default function RefaireSoiMeme300Vs8000() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/bmo-frais-compte"
+              href="/EMPIREBUSINESS/bmo-frais-compte"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               BMO veut 7 000 $ bloqués sinon 30,95 $ par mois →
@@ -316,7 +316,7 @@ export default function RefaireSoiMeme300Vs8000() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/facture-net90"
+              href="/EMPIREBUSINESS/facture-net90"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton gros client vient de passer à Net90 — ta facture attend 60
@@ -325,7 +325,7 @@ export default function RefaireSoiMeme300Vs8000() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/abonnements-payes-dans-le-vide"
+              href="/EMPIREBUSINESS/abonnements-payes-dans-le-vide"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu payes dans le vide pour des abonnements que tu n’utilises
@@ -335,7 +335,7 @@ export default function RefaireSoiMeme300Vs8000() {
         </ul>
         <p className="pt-2">
           <Link
-            href="/empirebusiness/presentation"
+            href="/EMPIREBUSINESS/presentation"
             className="text-zinc-300 font-semibold hover:underline"
           >
             ← Retour à EMPIRE BUSINESS

@@ -1,7 +1,7 @@
 /*
   INFO PAGE — EMPIRE BUSINESS (pour Gemini)
-  Page : /empirebusiness/impots-6-ans-arc
-  URL : https://echosai.ca/empirebusiness/impots-6-ans-arc
+  Page : /EMPIREBUSINESS/impots-6-ans-arc
+  URL : https://echosai.ca/EMPIREBUSINESS/impots-6-ans-arc
   Titre : Tu n'as pas déclaré tes impôts depuis 6 ans — voici comment t'en sortir avec l'ARC
   Image de fond : spotted-entreprise-fond.png
   Image de fond (dossier) : public/spotted-entreprise-fond.png
@@ -22,7 +22,7 @@ export const metadata = {
       "Tu n'as pas déclaré tes impôts depuis 6 ans — voici comment t'en sortir avec l'ARC",
     description:
       "Tu as reçu une lettre de l'ARC qui te demande de produire tes déclarations ? Voici comment produire 6 années, utiliser le programme de divulgations volontaires, et payer ce que tu dois en versements.",
-    url: "https://echosai.ca/empirebusiness/impots-6-ans-arc",
+    url: "https://echosai.ca/EMPIREBUSINESS/impots-6-ans-arc",
     siteName: "EMPIRE BUSINESS",
     images: [
       {
@@ -259,7 +259,7 @@ export default function Impots6AnsArc() {
         <ul className="space-y-2">
           <li>
             <Link
-              href="/empirebusiness/associe-vendre-sa-part"
+              href="/EMPIREBUSINESS/associe-vendre-sa-part"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton associé veut vendre sa part et tu n&apos;as pas
@@ -268,7 +268,7 @@ export default function Impots6AnsArc() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/revenus-en-chute"
+              href="/EMPIREBUSINESS/revenus-en-chute"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton resto ou ton gym a perdu la moitié de ses revenus ? →
@@ -276,7 +276,7 @@ export default function Impots6AnsArc() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/vente-entreprise-non-payee"
+              href="/EMPIREBUSINESS/vente-entreprise-non-payee"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu as vendu ton entreprise et les acheteurs ne paient plus ? →
@@ -284,7 +284,7 @@ export default function Impots6AnsArc() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/ou-passe-ton-argent"
+              href="/EMPIREBUSINESS/ou-passe-ton-argent"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu sais pas où passe ton argent chaque mois ? →
@@ -292,7 +292,7 @@ export default function Impots6AnsArc() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/abonnements-perso-oublies"
+              href="/EMPIREBUSINESS/abonnements-perso-oublies"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Netflix, Spotify, le gym... tu les payes encore ? →
@@ -301,7 +301,7 @@ export default function Impots6AnsArc() {
         </ul>
         <p className="pt-2">
           <Link
-            href="/empirebusiness/presentation"
+            href="/EMPIREBUSINESS/presentation"
             className="text-zinc-300 font-semibold hover:underline"
           >
             ← Retour à EMPIRE BUSINESS

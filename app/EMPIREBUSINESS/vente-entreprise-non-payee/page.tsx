@@ -1,7 +1,7 @@
 /*
   INFO PAGE — EMPIRE BUSINESS (pour Gemini)
-  Page : /empirebusiness/vente-entreprise-non-payee
-  URL : https://echosai.ca/empirebusiness/vente-entreprise-non-payee
+  Page : /EMPIREBUSINESS/vente-entreprise-non-payee
+  URL : https://echosai.ca/EMPIREBUSINESS/vente-entreprise-non-payee
   Titre : Tu as vendu ton entreprise et les acheteurs ne paient plus — voici comment te faire payer
   Image de fond : spotted-entreprise-fond.png
   Image de fond (dossier) : public/spotted-entreprise-fond.png
@@ -22,7 +22,7 @@ export const metadata = {
       "Tu as vendu ton entreprise et les acheteurs ne paient plus — voici comment te faire payer",
     description:
       "Les acheteurs ont payé le premier versement, puis plus rien — pendant que ton ancienne entreprise continue de faire de l'argent. Voici comment sécuriser un paiement échelonné pour vrai.",
-    url: "https://echosai.ca/empirebusiness/vente-entreprise-non-payee",
+    url: "https://echosai.ca/EMPIREBUSINESS/vente-entreprise-non-payee",
     siteName: "EMPIRE BUSINESS",
     images: [
       {
@@ -243,7 +243,7 @@ export default function VenteEntrepriseNonPayee() {
         <ul className="space-y-2">
           <li>
             <Link
-              href="/empirebusiness/associe-vendre-sa-part"
+              href="/EMPIREBUSINESS/associe-vendre-sa-part"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton associé veut vendre sa part et tu n&apos;as pas
@@ -252,7 +252,7 @@ export default function VenteEntrepriseNonPayee() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/revenus-en-chute"
+              href="/EMPIREBUSINESS/revenus-en-chute"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton resto ou ton gym a perdu la moitié de ses revenus ? →
@@ -260,7 +260,7 @@ export default function VenteEntrepriseNonPayee() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/impots-6-ans-arc"
+              href="/EMPIREBUSINESS/impots-6-ans-arc"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu n&apos;as pas déclaré tes impôts depuis 6 ans ? →
@@ -268,7 +268,7 @@ export default function VenteEntrepriseNonPayee() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/facture-net90"
+              href="/EMPIREBUSINESS/facture-net90"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton gros client vient de passer à Net90 — ta facture attend 60
@@ -277,7 +277,7 @@ export default function VenteEntrepriseNonPayee() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/abonnements-payes-dans-le-vide"
+              href="/EMPIREBUSINESS/abonnements-payes-dans-le-vide"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu payes dans le vide pour des abonnements que tu n’utilises
@@ -287,7 +287,7 @@ export default function VenteEntrepriseNonPayee() {
         </ul>
         <p className="pt-2">
           <Link
-            href="/empirebusiness/presentation"
+            href="/EMPIREBUSINESS/presentation"
             className="text-zinc-300 font-semibold hover:underline"
           >
             ← Retour à EMPIRE BUSINESS

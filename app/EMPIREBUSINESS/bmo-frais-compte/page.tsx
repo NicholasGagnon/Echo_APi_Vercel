@@ -1,7 +1,7 @@
 /*
   INFO PAGE — EMPIRE BUSINESS (pour Gemini)
-  Page : /empirebusiness/bmo-frais-compte
-  URL : https://echosai.ca/empirebusiness/bmo-frais-compte
+  Page : /EMPIREBUSINESS/bmo-frais-compte
+  URL : https://echosai.ca/EMPIREBUSINESS/bmo-frais-compte
   Titre : BMO veut 7 000 $ bloqués sinon 30,95 $ par mois — voici comment garder ton compte gratuit
   Image de fond : spotted-entreprise-fond.png
   Image de fond (dossier) : public/spotted-entreprise-fond.png
@@ -22,7 +22,7 @@ export const metadata = {
       "BMO veut 7 000 $ bloqués sinon 30,95 $ par mois — voici comment garder ton compte gratuit",
     description:
       "À partir du 1er février 2027, BMO demande 7 000 $ bloqués dans ton compte sinon tu payes 30,95 $ par mois. Voici comment garder un compte gratuit, sans laisser ton argent dormir à 0 %.",
-    url: "https://echosai.ca/empirebusiness/bmo-frais-compte",
+    url: "https://echosai.ca/EMPIREBUSINESS/bmo-frais-compte",
     siteName: "EMPIRE BUSINESS",
     images: [
       {
@@ -224,7 +224,7 @@ export default function BmoFraisCompte() {
         <ul className="space-y-2">
           <li>
             <Link
-              href="/empirebusiness/facture-net90"
+              href="/EMPIREBUSINESS/facture-net90"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton gros client vient de passer à Net90 — ta facture attend 60
@@ -233,7 +233,7 @@ export default function BmoFraisCompte() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/site-web-poursuites"
+              href="/EMPIREBUSINESS/site-web-poursuites"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Un cabinet a poursuivi 155 sites web en 1 an pour 2 détails →
@@ -241,7 +241,7 @@ export default function BmoFraisCompte() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/abonnements-payes-dans-le-vide"
+              href="/EMPIREBUSINESS/abonnements-payes-dans-le-vide"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu payes dans le vide pour des abonnements que tu n’utilises
@@ -250,7 +250,7 @@ export default function BmoFraisCompte() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/abonnements-perso-oublies"
+              href="/EMPIREBUSINESS/abonnements-perso-oublies"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Netflix, Spotify, le gym... tu les payes encore ? →
@@ -258,7 +258,7 @@ export default function BmoFraisCompte() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/ou-passe-ton-argent"
+              href="/EMPIREBUSINESS/ou-passe-ton-argent"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu sais pas où passe ton argent chaque mois ? →
@@ -267,7 +267,7 @@ export default function BmoFraisCompte() {
         </ul>
         <p className="pt-2">
           <Link
-            href="/empirebusiness/presentation"
+            href="/EMPIREBUSINESS/presentation"
             className="text-zinc-300 font-semibold hover:underline"
           >
             ← Retour à EMPIRE BUSINESS

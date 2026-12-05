@@ -1,7 +1,7 @@
 /*
   INFO PAGE — EMPIRE BUSINESS (vague 5, post #14)
-  Page : /empirebusiness/invisible-chatgpt
-  URL : https://echosai.ca/empirebusiness/invisible-chatgpt
+  Page : /EMPIREBUSINESS/invisible-chatgpt
+  URL : https://echosai.ca/EMPIREBUSINESS/invisible-chatgpt
   Titre : Ton commerce est #1 sur Google, mais ChatGPT ne connaît même pas ton nom — voici comment te faire voir par les IA
   Preuves Reddit (lecture directe dans le navigateur par Carte, agent principal, 1er déc. 2026 au soir ;
   le sous-agent qui a construit le lot n'a pas pu relire Reddit — domaine bloqué pour browser.open dans sa session) :
@@ -45,7 +45,7 @@ export const metadata = {
       "Ton commerce est #1 sur Google, mais ChatGPT ne connaît même pas ton nom — voici comment te faire voir par les IA",
     description:
       "Ton commerce est premier sur Google. Mais quand quelqu'un demande à ChatGPT où aller, ton nom n'apparaît jamais. Voici comment te faire voir par les IA.",
-    url: "https://echosai.ca/empirebusiness/invisible-chatgpt",
+    url: "https://echosai.ca/EMPIREBUSINESS/invisible-chatgpt",
     siteName: "EMPIRE BUSINESS",
     images: [
       {
@@ -248,7 +248,7 @@ export default function InvisibleChatgpt() {
         <ul className="space-y-2">
           <li>
             <Link
-              href="/empirebusiness/facture-ia-cursor"
+              href="/EMPIREBUSINESS/facture-ia-cursor"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Cursor t&apos;a facturé 2 799 $ malgré ta limite de 1 000 $,
@@ -257,7 +257,7 @@ export default function InvisibleChatgpt() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/windows-11-impression"
+              href="/EMPIREBUSINESS/windows-11-impression"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               La mise à jour de Windows 11 a tué ton imprimante →
@@ -265,7 +265,7 @@ export default function InvisibleChatgpt() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/chargeback-preuve-livraison"
+              href="/EMPIREBUSINESS/chargeback-preuve-livraison"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton client a reçu sa commande et la banque a repris tes
@@ -274,7 +274,7 @@ export default function InvisibleChatgpt() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/300-vs-8000-refaire-soi-meme"
+              href="/EMPIREBUSINESS/300-vs-8000-refaire-soi-meme"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Annuler un outil à 300 $ par mois pour le refaire à 8 000 $ par
@@ -283,7 +283,7 @@ export default function InvisibleChatgpt() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/abonnements-payes-dans-le-vide"
+              href="/EMPIREBUSINESS/abonnements-payes-dans-le-vide"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Tu payes dans le vide pour des abonnements que tu n’utilises
@@ -293,7 +293,7 @@ export default function InvisibleChatgpt() {
         </ul>
         <p className="pt-2">
           <Link
-            href="/empirebusiness/presentation"
+            href="/EMPIREBUSINESS/presentation"
             className="text-zinc-300 font-semibold hover:underline"
           >
             ← Retour à EMPIRE BUSINESS

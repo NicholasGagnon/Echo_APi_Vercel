@@ -1,7 +1,7 @@
 /*
   INFO PAGE — EMPIRE BUSINESS (vague 6, post #19)
-  Page : /empirebusiness/copilot-modifie-fichiers
-  URL : https://echosai.ca/empirebusiness/copilot-modifie-fichiers
+  Page : /EMPIREBUSINESS/copilot-modifie-fichiers
+  URL : https://echosai.ca/EMPIREBUSINESS/copilot-modifie-fichiers
   Titre : Copilot peut modifier tes fichiers sans te le demander — voici comment l'empêcher de toucher à tes documents
   Preuves Reddit (lecture directe dans le navigateur par Carte, agent principal, 2 déc. 2026 au matin ;
   le sous-agent qui a construit le lot n'a pas pu relire Reddit — domaine bloqué pour browser.open dans sa session) :
@@ -61,7 +61,7 @@ export const metadata = {
       "Copilot peut modifier tes fichiers sans te le demander — voici comment l'empêcher de toucher à tes documents",
     description:
       "Tu demandes à Copilot de corriger un mot dans ton Word. Il peut réécrire ton fichier OneDrive — sans te demander, sans te dire lequel. Voici comment l'empêcher de toucher à tes documents.",
-    url: "https://echosai.ca/empirebusiness/copilot-modifie-fichiers",
+    url: "https://echosai.ca/EMPIREBUSINESS/copilot-modifie-fichiers",
     siteName: "EMPIRE BUSINESS",
     images: [
       {
@@ -340,7 +340,7 @@ export default function CopilotModifieFichiers() {
         <ul className="space-y-2">
           <li>
             <Link
-              href="/empirebusiness/wealthsimple-fin-recompenses"
+              href="/EMPIREBUSINESS/wealthsimple-fin-recompenses"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Wealthsimple coupe tes intérêts de moitié et met fin à tes
@@ -349,7 +349,7 @@ export default function CopilotModifieFichiers() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/shopify-3800-applis-retirees"
+              href="/EMPIREBUSINESS/shopify-3800-applis-retirees"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Shopify a retiré 3 800 applis en une nuit — la tienne peut
@@ -358,7 +358,7 @@ export default function CopilotModifieFichiers() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/invisible-chatgpt"
+              href="/EMPIREBUSINESS/invisible-chatgpt"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Ton commerce est #1 sur Google, mais ChatGPT ne connaît même
@@ -367,7 +367,7 @@ export default function CopilotModifieFichiers() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/facture-ia-cursor"
+              href="/EMPIREBUSINESS/facture-ia-cursor"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               Cursor t&apos;a facturé 2 799 $ malgré ta limite de 1 000 $,
@@ -376,7 +376,7 @@ export default function CopilotModifieFichiers() {
           </li>
           <li>
             <Link
-              href="/empirebusiness/windows-11-impression"
+              href="/EMPIREBUSINESS/windows-11-impression"
               className="text-[#E8112D] font-semibold hover:underline"
             >
               La mise à jour de Windows 11 a tué ton imprimante →
@@ -385,7 +385,7 @@ export default function CopilotModifieFichiers() {
         </ul>
         <p className="pt-2">
           <Link
-            href="/empirebusiness/presentation"
+            href="/EMPIREBUSINESS/presentation"
             className="text-zinc-300 font-semibold hover:underline"
           >
             ← Retour à EMPIRE BUSINESS
