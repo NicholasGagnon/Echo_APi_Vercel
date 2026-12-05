@@ -1,8 +1,8 @@
 /*
-  INFO PAGE — Portfolio EMPIRE BUSINESS
+  INFO PAGE — Portfolio (sans marque EMPIRE BUSINESS, Kelsie 5 dec. 08:12)
   Page : /portfolio-echoai
   URL : https://echosai.ca/portfolio-echoai
-  Titre : EMPIRE BUSINESS – Greeting Card PSD Templates
+  Titre : Greeting Card PSD Templates
   Contenu : 5 modèles de cartes de souhaits en PSD (dossier Carte/creative dans la boîte)
   1. Botanical Elegance — "A LITTLE MOMENT OF JOY" (direction01-cmyk.psd)
   2. Swiss Modernist — "A REASON TO CELEBRATE" (direction04-swiss.psd)
@@ -20,9 +20,9 @@
   echoai-card-swiss.psd, echoai-card-artdeco.psd, echoai-card-playful.psd,
   echoai-card-travel.psd (~19 Mo chaque) — chaque carte a un bouton
   "Download PSD" qui pointe vers son fichier.
-  Texte de présentation : repris du courriel Magnific — ce qu'EMPIRE BUSINESS crée,
+  Texte de présentation : repris du courriel Magnific — ce qu'on crée,
   ce sont des templates PSD en calques, PAS les PNG découpés de Redbubble.
-  Auteure : EMPIRE BUSINESS (Nicholas Gagnon, nicogag6). Page en anglais : le public
+  Auteur : Nicholas Gagnon (nicogag6). Page en anglais : le public
   visé est celui des programmes de contributeurs (Magnific, Adobe Stock...).
   But : Magnific voit chaque carte et télécharge les PSD, puis on leur
   envoie le lien du site par courriel.
@@ -45,21 +45,21 @@
 import React from "react";
 
 export const metadata = {
-  title: "EMPIRE BUSINESS – Greeting Card PSD Templates",
+  title: "Greeting Card PSD Templates",
   description:
-    "Five print-ready greeting card templates by EMPIRE BUSINESS: layered PSD files, A5, 300 dpi, CMYK Coated FOGRA27, with an empty photo frame ready for your own picture.",
+    "Five print-ready greeting card templates: layered PSD files, A5, 300 dpi, CMYK Coated FOGRA27, with an empty photo frame ready for your own picture.",
   openGraph: {
-    title: "EMPIRE BUSINESS – Greeting Card PSD Templates",
+    title: "Greeting Card PSD Templates",
     description:
-      "Five print-ready greeting card templates by EMPIRE BUSINESS: layered PSD files, A5, 300 dpi, CMYK Coated FOGRA27, with an empty photo frame ready for your own picture.",
+      "Five print-ready greeting card templates: layered PSD files, A5, 300 dpi, CMYK Coated FOGRA27, with an empty photo frame ready for your own picture.",
     url: "https://echosai.ca/portfolio-echoai",
     siteName: "EchoAI",
     images: [
       {
-        url: "https://echosai.ca/empire-business-logo-crown.png",
-        width: 1536,
-        height: 1024,
-        alt: "EMPIRE BUSINESS logo — silver crown and skyline emblem",
+        url: "https://echosai.ca/echoai-card-botanical.jpg",
+        width: 1748,
+        height: 2480,
+        alt: "Botanical Elegance greeting card — A Little Moment of Joy",
       },
     ],
     locale: "en_US",
@@ -138,20 +138,13 @@ const templates = [
 export default function PortfolioEchoai() {
   return (
     <div className="space-y-6">
-      {/* HERO — blanc, logo EMPIRE BUSINESS, rouge vif */}
+      {/* HERO — blanc, rouge vif (logo retire, Kelsie 5 dec. 08:12) */}
       <section className="rounded-2xl p-6 sm:p-10 space-y-5 bg-white border border-slate-200 shadow-sm">
-        <img
-          src="/empire-business-logo-crown.png"
-          alt="EMPIRE BUSINESS logo — silver crown and skyline emblem"
-          width={1536}
-          height={1024}
-          style={{ width: 280, height: "auto" }}
-        />
         <span className="inline-block text-xs font-bold uppercase tracking-wider bg-[#E8112D] text-white px-2.5 py-1 rounded">
-          Portfolio — EMPIRE BUSINESS
+          Portfolio
         </span>
         <h1 className="text-3xl sm:text-4xl font-extrabold leading-tight text-slate-950">
-          EMPIRE BUSINESS – Greeting Card PSD Templates
+          Greeting Card PSD Templates
         </h1>
         <div className="h-1 w-24 bg-[#E8112D] rounded" />
         <p className="text-lg text-slate-700 max-w-2xl">
@@ -160,7 +153,7 @@ export default function PortfolioEchoai() {
           empty photo frame ready for the buyer&apos;s own picture.
         </p>
         <p className="text-base text-slate-600 max-w-2xl">
-          By EMPIRE BUSINESS (Nicholas Gagnon). Built to contributor specifications —
+          By Nicholas Gagnon. Built to contributor specifications —
           A5, 300 dpi, CMYK Coated FOGRA27, layers named in English.
         </p>
       </section>
@@ -168,14 +161,14 @@ export default function PortfolioEchoai() {
       {/* WHAT ECHOAI CREATES — texte de présentation du courriel Magnific */}
       <section className="bg-white rounded-2xl p-6 sm:p-10 border border-slate-200 border-l-4 border-l-[#E8112D] shadow-sm space-y-4">
         <h2 className="text-2xl font-extrabold text-slate-900">
-          What EMPIRE BUSINESS actually creates
+          What we actually create
         </h2>
         <p className="text-lg text-slate-700">
           You may have seen the Redbubble shop — but that portfolio does not
-          show what EMPIRE BUSINESS actually creates. These are not cut-out PNGs.
+          show what we actually create. These are not cut-out PNGs.
         </p>
         <p className="text-lg text-slate-700">
-          What EMPIRE BUSINESS creates is layered PSD greeting card templates, made to
+          What we create is layered PSD greeting card templates, made to
           print specifications: CMYK, Coated FOGRA27, A5, 300 dpi, editable
           layers named in English, with an empty image frame the buyer fills
           with their own photo.
@@ -256,7 +249,7 @@ export default function PortfolioEchoai() {
       {/* FOOTER NOTE */}
       <section className="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
         <p className="text-lg text-slate-700">
-          Portfolio by EMPIRE BUSINESS — Nicholas Gagnon. These five templates were
+          Portfolio by Nicholas Gagnon. These five templates were
           created for contributor programmes and print-on-demand shops.
         </p>
       </section>
