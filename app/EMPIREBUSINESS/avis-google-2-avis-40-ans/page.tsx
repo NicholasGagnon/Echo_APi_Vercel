@@ -71,6 +71,12 @@ export const metadata = {
     locale: "fr_CA",
     type: "article",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "2 avis Google après 40 ans d'entreprise — voici comment récolter des avis sans courir après tes clients",
+    description: "Ton entreprise existe depuis 40 ans, tout le monde te connaît dans ton coin… et tu as 2 avis Google. Voici comment récolter des avis sans courir après tes clients.",
+    images: ["https://echosai.ca/spotted-entreprise-fond.png"],
+  },
 };
 
 export default function AvisGoogle2Avis40Ans() {

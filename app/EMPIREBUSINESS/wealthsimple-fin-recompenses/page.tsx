@@ -87,6 +87,12 @@ export const metadata = {
     locale: "fr_CA",
     type: "article",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Wealthsimple coupe tes intérêts de moitié et met fin à tes récompenses — voici comment réclamer ce qui te revient avant janvier",
+    description: "Ta paie chez Wealthsimple rapportait 2,25 %. Elle passe à 1 %, et tes récompenses disparaissent en janvier. Voici comment récupérer ce qui te revient avant janvier.",
+    images: ["https://echosai.ca/spotted-entreprise-fond.png"],
+  },
 };
 
 export default function WealthsimpleFinRecompenses() {

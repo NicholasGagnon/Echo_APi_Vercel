@@ -58,6 +58,12 @@ export const metadata = {
     locale: "fr_CA",
     type: "article",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Cursor t'a facturé 2 799 $ malgré ta limite de 1 000 $, puis 2 244 $ une deuxième fois — voici comment ne plus jamais te faire avoir",
+    description: "Tu as mis une limite de 1 000 $ sur ton outil IA. Il t'a facturé 2 799 $. Il t'a remboursé 1 799 $... puis il t'a facturé 2 244 $ une deuxième fois, pour la même utilisation. Voici comment ne plus jamais te faire avoir.",
+    images: ["https://echosai.ca/spotted-entreprise-fond.png"],
+  },
 };
 
 export default function FactureIaCursor() {

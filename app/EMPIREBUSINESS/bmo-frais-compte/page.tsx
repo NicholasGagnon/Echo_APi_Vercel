@@ -35,6 +35,12 @@ export const metadata = {
     locale: "fr_CA",
     type: "article",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "BMO veut 7 000 $ bloqués sinon 30,95 $ par mois — voici comment garder ton compte gratuit",
+    description: "À partir du 1er février 2027, BMO demande 7 000 $ bloqués dans ton compte sinon tu payes 30,95 $ par mois. Voici comment garder un compte gratuit, sans laisser ton argent dormir à 0 %.",
+    images: ["https://echosai.ca/spotted-entreprise-fond.png"],
+  },
 };
 
 export default function BmoFraisCompte() {

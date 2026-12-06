@@ -34,6 +34,12 @@ export const metadata = {
     locale: "fr_CA",
     type: "article",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Netflix, Spotify, le gym... tu les payes encore ?",
+    description: "Netflix, Spotify, le gym... des abonnements que tu payes chaque mois sans t'en rendre compte. Voici ce que les Canadiens utilisent pour les retrouver, avec un essai gratuit de 30 jours.",
+    images: ["https://echosai.ca/spotted-entreprise-fond.png"],
+  },
 };
 
 export default function AbonnementsPersoOublies() {

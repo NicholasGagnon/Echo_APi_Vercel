@@ -35,6 +35,12 @@ export const metadata = {
     locale: "fr_CA",
     type: "article",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Ton associé veut vendre sa part et tu n'as pas l'argent pour la racheter — voici comment ne pas te faire avoir",
+    description: "Ton associé veut partir et te vendre sa moitié au prix qu'il a trouvé sur Google. Voici comment faire évaluer ton entreprise pour vrai, payer en plusieurs fois, et mettre ça par écrit.",
+    images: ["https://echosai.ca/spotted-entreprise-fond.png"],
+  },
 };
 
 export default function AssocieVendreSaPart() {

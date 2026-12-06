@@ -35,6 +35,12 @@ export const metadata = {
     locale: "fr_CA",
     type: "article",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Tu as vendu ton entreprise et les acheteurs ne paient plus — voici comment te faire payer",
+    description: "Les acheteurs ont payé le premier versement, puis plus rien — pendant que ton ancienne entreprise continue de faire de l'argent. Voici comment sécuriser un paiement échelonné pour vrai.",
+    images: ["https://echosai.ca/spotted-entreprise-fond.png"],
+  },
 };
 
 export default function VenteEntrepriseNonPayee() {

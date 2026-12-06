@@ -34,6 +34,12 @@ export const metadata = {
     locale: "fr_CA",
     type: "article",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Tu sais pas où passe ton argent chaque mois ?",
+    description: "Ton argent disparaît chaque mois sans que tu saches où il va ? YNAB, l’app la plus recommandée par les Canadiens, avec un essai gratuit de 34 jours.",
+    images: ["https://echosai.ca/spotted-entreprise-fond.png"],
+  },
 };
 
 export default function OuPasseTonArgent() {

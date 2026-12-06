@@ -35,6 +35,12 @@ export const metadata = {
     locale: "fr_CA",
     type: "article",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Ton resto ou ton gym a perdu la moitié de ses revenus — voici comment trouver pourquoi",
+    description: "Tes revenus ont chuté de moitié depuis l'an dernier, sans raison claire. Voici comment vérifier si tes clients te trouvent encore, demander des avis, et négocier ton loyer.",
+    images: ["https://echosai.ca/spotted-entreprise-fond.png"],
+  },
 };
 
 export default function RevenusEnChute() {

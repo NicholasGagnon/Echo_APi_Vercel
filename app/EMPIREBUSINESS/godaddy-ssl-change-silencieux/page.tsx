@@ -65,6 +65,12 @@ export const metadata = {
     locale: "fr_CA",
     type: "article",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Ton site est hors ligne — et tu n'as rien touché : ton hébergeur a changé ton plan SSL sans te le dire",
+    description: "Ton certificat SSL a expiré, ton site est hors ligne, et ton hébergeur a ajouté un produit à ton compte sans ta permission. Voici comment remettre ton site en ligne gratuitement, en une heure.",
+    images: ["https://echosai.ca/spotted-entreprise-fond.png"],
+  },
 };
 
 export default function GodaddySslChangeSilencieux() {

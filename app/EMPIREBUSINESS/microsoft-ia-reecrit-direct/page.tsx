@@ -60,6 +60,12 @@ export const metadata = {
     locale: "fr_CA",
     type: "article",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Microsoft veut breveter une IA qui réécrit les paroles en direct — même les vidéos en direct pourront mentir",
+    description: "Microsoft vient de breveter une IA qui peut changer ce que dit quelqu'un en direct — et lui faire bouger les lèvres comme s'il l'avait vraiment dit. Voici comment repérer une vidéo truquée avant de la croire.",
+    images: ["https://echosai.ca/spotted-entreprise-fond.png"],
+  },
 };
 
 export default function MicrosoftIaReecritDirect() {

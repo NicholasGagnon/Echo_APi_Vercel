@@ -35,6 +35,12 @@ export const metadata = {
     locale: "fr_CA",
     type: "article",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Ton gros client vient de passer à Net90 — ta facture de 60 000 $ attend 60 jours de plus. Voici comment te faire payer quand même.",
+    description: "Ton gros client te payait dans 30 jours, il vient de passer à 90 jours — même pour les factures déjà envoyées. Voici comment te faire payer quand même, sans attendre 3 mois.",
+    images: ["https://echosai.ca/spotted-entreprise-fond.png"],
+  },
 };
 
 export default function ClientNet90Facture() {

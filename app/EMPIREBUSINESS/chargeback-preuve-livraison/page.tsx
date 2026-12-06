@@ -49,6 +49,12 @@ export const metadata = {
     locale: "fr_CA",
     type: "article",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Ton client a reçu sa commande et la banque a quand même repris tes 2 400 $ — voici comment te protéger",
+    description: "Tu as livré, le client a signé pour la livraison, et la banque a quand même repris ton argent pour le lui redonner — même avec ta preuve signée. Voici comment te protéger.",
+    images: ["https://echosai.ca/spotted-entreprise-fond.png"],
+  },
 };
 
 export default function ChargebackPreuveLivraison() {

@@ -35,6 +35,12 @@ export const metadata = {
     locale: "fr_CA",
     type: "article",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Tu n'as pas déclaré tes impôts depuis 6 ans — voici comment t'en sortir avec l'ARC",
+    description: "Tu as reçu une lettre de l'ARC qui te demande de produire tes déclarations ? Voici comment produire 6 années, utiliser le programme de divulgations volontaires, et payer ce que tu dois en versements.",
+    images: ["https://echosai.ca/spotted-entreprise-fond.png"],
+  },
 };
 
 export default function Impots6AnsArc() {

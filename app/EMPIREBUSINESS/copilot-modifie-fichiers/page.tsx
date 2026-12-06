@@ -74,6 +74,12 @@ export const metadata = {
     locale: "fr_CA",
     type: "article",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Copilot peut modifier tes fichiers sans te le demander — voici comment l'empêcher de toucher à tes documents",
+    description: "Tu demandes à Copilot de corriger un mot dans ton Word. Il peut réécrire ton fichier OneDrive — sans te demander, sans te dire lequel. Voici comment l'empêcher de toucher à tes documents.",
+    images: ["https://echosai.ca/spotted-entreprise-fond.png"],
+  },
 };
 
 export default function CopilotModifieFichiers() {

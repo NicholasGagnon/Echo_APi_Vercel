@@ -57,6 +57,12 @@ export const metadata = {
     locale: "fr_CA",
     type: "article",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "QuickBooks te coûte 110 $ par mois, la 6e personne te fait passer à 220 $ — voici comment vérifier si tu peux descendre d'un plan",
+    description: "QuickBooks te coûte 110 $ par mois pour 5 personnes, et la 6e personne te fait passer à 220 $. Beaucoup de monde paye le gros plan sans utiliser ce qu'il offre. Voici comment vérifier si tu peux descendre d'un plan.",
+    images: ["https://echosai.ca/spotted-entreprise-fond.png"],
+  },
 };
 
 export default function QuickbooksPlanTropCher() {

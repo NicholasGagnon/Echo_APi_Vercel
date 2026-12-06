@@ -61,6 +61,12 @@ export const metadata = {
     locale: "fr_CA",
     type: "article",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "La mise à jour de Windows 11 a tué ton imprimante — voici comment réparer ça",
+    description: "La mise à jour de Windows 11 a tué ton imprimante. Plus rien n'imprime, et le problème vient de la mise à jour elle-même. Voici comment réparer ça.",
+    images: ["https://echosai.ca/spotted-entreprise-fond.png"],
+  },
 };
 
 export default function Windows11Impression() {

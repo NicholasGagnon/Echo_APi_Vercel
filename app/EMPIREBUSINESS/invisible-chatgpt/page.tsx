@@ -58,6 +58,12 @@ export const metadata = {
     locale: "fr_CA",
     type: "article",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Ton commerce est #1 sur Google, mais ChatGPT ne connaît même pas ton nom — voici comment te faire voir par les IA",
+    description: "Ton commerce est premier sur Google. Mais quand quelqu'un demande à ChatGPT où aller, ton nom n'apparaît jamais. Voici comment te faire voir par les IA.",
+    images: ["https://echosai.ca/spotted-entreprise-fond.png"],
+  },
 };
 
 export default function InvisibleChatgpt() {

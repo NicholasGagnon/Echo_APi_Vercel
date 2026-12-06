@@ -64,6 +64,12 @@ export const metadata = {
     locale: "fr_CA",
     type: "article",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Annuler un outil à 300 $ par mois pour le refaire à 8 000 $ par mois — voici comment calculer le vrai prix avant d'annuler",
+    description: "Un client annule son outil à 300 $ par mois pour le refaire lui-même : 8 000 $ par mois, 3 mois de travail, et le résultat est pire. Voici comment calculer le vrai prix avant d'annuler un outil.",
+    images: ["https://echosai.ca/spotted-entreprise-fond.png"],
+  },
 };
 
 export default function RefaireSoiMeme300Vs8000() {

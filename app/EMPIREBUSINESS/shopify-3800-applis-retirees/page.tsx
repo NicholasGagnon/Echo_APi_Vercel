@@ -70,6 +70,12 @@ export const metadata = {
     locale: "fr_CA",
     type: "article",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Shopify a retiré 3 800 applis en une nuit — voici comment vérifier les tiennes avant le 15 janvier",
+    description: "Shopify a retiré 3 800 applis de sa boutique en une nuit. La tienne peut disparaître sans que tu aies rien fait — et elle arrête de marcher le 1er avril. Voici comment vérifier tes applis avant qu'il soit trop tard.",
+    images: ["https://echosai.ca/spotted-entreprise-fond.png"],
+  },
 };
 
 export default function Shopify3800ApplisRetirees() {

@@ -35,6 +35,12 @@ export const metadata = {
     locale: "fr_CA",
     type: "article",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Un cabinet a poursuivi 155 sites web en 1 an pour 2 détails — voici comment vérifier le tien",
+    description: "Un seul cabinet a poursuivi 155 sites web en 1 an, toujours pour les 2 mêmes détails. Voici comment vérifier le tien gratuitement, avant que ça t'arrive.",
+    images: ["https://echosai.ca/spotted-entreprise-fond.png"],
+  },
 };
 
 export default function SiteWebPoursuites() {

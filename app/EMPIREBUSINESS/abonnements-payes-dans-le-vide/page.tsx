@@ -34,6 +34,12 @@ export const metadata = {
     locale: "fr_CA",
     type: "article",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Tu payes dans le vide pour des abonnements que tu n’utilises plus",
+    description: "23 logiciels, 4 100 $ par mois, presque 50 000 $ par année. La vraie solution, selon Reddit : consolider, pas compter des reçus.",
+    images: ["https://echosai.ca/spotted-entreprise-fond.png"],
+  },
 };
 
 export default function AbonnementsPayesDansLeVide() {
