@@ -25,6 +25,13 @@
   Spécifications (requirements.txt, dossier Creative/Vecteezy) : 100 %
   photoréaliste, pas de texte/logo/personne, espace pour le texte,
   4000x5600 px (22,4 MP, < 25 MP), sRGB, < 50 Mo.
+  7 déc. 02:00 : plan corrigé avec Kelsie — PAS DE DOUBLONS : la page
+  affiche les ORIGINAUX (67 Mo) et le bouton « Download Original »
+  télécharge l'original complet (jamais une version réduite). Les
+  aperçus légers (*-preview.jpg) et les copies dans public/vecteezy/
+  sont des doublons → tous renommés « a supprimer — … » (30 fichiers,
+  à vider par Nico/Kelsie). Images : public/vecteezy-*.jpg à la racine
+  de public/ seulement.
   Formats (Kelsie, 7 déc. 01:41) : portrait 4000x5600 (5:7) ET paysage
   5600x4000 (7:5) — chaque image porte ses propres dimensions dans
   le tableau `textures` (champs width/height).
@@ -192,7 +199,8 @@ export default function VecteezyPortfolio() {
         <p className="text-base text-slate-600 max-w-2xl">
           By Nicholas Gagnon. Textures built to Vecteezy contributor
           specifications — portrait 4000 × 5600 px or landscape 5600 ×
-          4000 px, sRGB.
+          4000 px, sRGB. Click Download Original under each texture to
+          save the full-resolution file.
         </p>
       </section>
 
@@ -243,6 +251,13 @@ export default function VecteezyPortfolio() {
                 </h3>
                 <p className="text-base text-slate-600">{t.style}</p>
                 <p className="text-base text-slate-500">{t.specs}</p>
+                <a
+                  href={t.src}
+                  download={t.src.split("/").pop()}
+                  className="inline-block mt-3 bg-[#E8112D] text-white font-bold px-4 py-2 rounded-lg"
+                >
+                  Download Original
+                </a>
               </div>
             </article>
           ))}
