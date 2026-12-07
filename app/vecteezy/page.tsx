@@ -6,15 +6,28 @@
   Contenu : portfolio EchoAi pour la candidature contributeur Vecteezy —
   présentation courte (artiste numérique : textures et illustrations)
   + galerie de 10 images avec un titre chacune.
-  7 déc. : 2 images prêtes seulement (dossier Creative/Vecteezy dans la boîte) —
-  les 8 autres s'ajoutent dans le tableau `textures` quand elles sont prêtes.
-  1. Ivory Paper — Fern Relief (Papier_Ivoire_Fougere_Relief.jpg)
-  2. Cream Porcelain — Blue Enamel (Porcelaine_Creme_Email_Bleu.jpg)
-  Images : public/vecteezy-ivory-paper-fern.jpg,
-  public/vecteezy-cream-porcelain-blue.jpg (4000x5600, 5:7, sRGB, JPG)
+  7 déc. 01:44 : les 10 images sont dans le dossier Creative/Vecteezy
+  (il y en avait 11 — Porcelaine Cream retirée par Kelsie, elle l'aime pas).
+  1. Ivory Paper — Fern Relief (4000x5600)
+  2. Light Concrete — Turquoise Paint and Rust (5600x4000)
+  3. Clear Water Stream — Blond Sand (4000x5600)
+  4. Autumn Forest — Misty Trail (4000x5600)
+  5. Anthracite Granite — Oxidized Copper (4000x5600)
+  6. Urban Bridge — Blue Hour (5600x4000)
+  7. Clear Stream — Limestone Rocks (4000x5600)
+  8. Luxurious Living Room — Travertine and Linen (4000x5600)
+  9. Frosted Fir — Fresh Snow (4000x5600)
+  10. Alpine Valley — Winding River (5600x4000)
+  Cream Porcelain — Blue Enamel RETIRÉE par Kelsie le 7 déc. 01:41
+  (« j'aime pas ») : pas sur la page, fichier renommé
+  « a supprimer — … » dans public/ (à vider par Nico/Kelsie).
+  Images : public/vecteezy-*.jpg (4000x5600 ou 5600x4000, sRGB, JPG)
   Spécifications (requirements.txt, dossier Creative/Vecteezy) : 100 %
   photoréaliste, pas de texte/logo/personne, espace pour le texte,
   4000x5600 px (22,4 MP, < 25 MP), sRGB, < 50 Mo.
+  Formats (Kelsie, 7 déc. 01:41) : portrait 4000x5600 (5:7) ET paysage
+  5600x4000 (7:5) — chaque image porte ses propres dimensions dans
+  le tableau `textures` (champs width/height).
   Auteur : Nicholas Gagnon (nicogag6). Page en anglais : le public visé
   est le programme de contributeurs Vecteezy.
   Design : même gabarit que /portfolio-echoai — page blanche, ligne rouge,
@@ -35,10 +48,10 @@ export const metadata = {
     siteName: "EchoAI",
     images: [
       {
-        url: "https://echosai.ca/vecteezy-cream-porcelain-blue.jpg",
+        url: "https://echosai.ca/vecteezy-ivory-paper-fern.jpg",
         width: 4000,
         height: 5600,
-        alt: "Cream Porcelain — Blue Enamel texture",
+        alt: "Ivory Paper — Fern Relief texture",
       },
     ],
     locale: "en_US",
@@ -50,6 +63,8 @@ const textures = [
   {
     src: "/vecteezy-ivory-paper-fern.jpg",
     alt: "Ivory Paper — Fern Relief texture, soft fern relief on ivory paper",
+    width: 4000,
+    height: 5600,
     collection: "Texture Collection",
     title: "Ivory Paper — Fern Relief",
     style:
@@ -57,13 +72,103 @@ const textures = [
     specs: "4000 × 5600 px · 5:7 · sRGB JPG",
   },
   {
-    src: "/vecteezy-cream-porcelain-blue.jpg",
-    alt: "Cream Porcelain — Blue Enamel texture, cream porcelain with a soft blue enamel wash",
+    src: "/vecteezy-light-concrete-rust.jpg",
+    alt: "Light Concrete — Turquoise Paint and Rust texture, peeling turquoise paint over rust-orange on pale concrete",
+    width: 5600,
+    height: 4000,
     collection: "Texture Collection",
-    title: "Cream Porcelain — Blue Enamel",
+    title: "Light Concrete — Turquoise Paint and Rust",
     style:
-      "Cream porcelain with a soft blue enamel wash along the base — wide open space on top for text and graphics.",
+      "Pale concrete with peeling turquoise paint over rust-orange — raw, weathered, with a wide clean area for text.",
+    specs: "5600 × 4000 px · 7:5 · sRGB JPG",
+  },
+  {
+    src: "/vecteezy-clear-water-sand.jpg",
+    alt: "Clear Water Stream — Blond Sand texture, a thin stream of clear water crossing warm blond sand",
+    width: 4000,
+    height: 5600,
+    collection: "Texture Collection",
+    title: "Clear Water Stream — Blond Sand",
+    style:
+      "A thin stream of clear water crossing warm blond sand — calm, bright, with plenty of open space.",
     specs: "4000 × 5600 px · 5:7 · sRGB JPG",
+  },
+  {
+    src: "/vecteezy-autumn-forest-trail.jpg",
+    alt: "Autumn Forest — Misty Trail, a misty autumn trail under birch and maple with red and gold leaves",
+    width: 4000,
+    height: 5600,
+    collection: "Texture Collection",
+    title: "Autumn Forest — Misty Trail",
+    style:
+      "A misty autumn trail under birch and maple — red and gold leaves, soft fog, quiet and atmospheric.",
+    specs: "4000 × 5600 px · 5:7 · sRGB JPG",
+  },
+  {
+    src: "/vecteezy-anthracite-granite-copper.jpg",
+    alt: "Anthracite Granite — Oxidized Copper texture, dark anthracite granite with a whisper of oxidized copper green",
+    width: 4000,
+    height: 5600,
+    collection: "Texture Collection",
+    title: "Anthracite Granite — Oxidized Copper",
+    style:
+      "Dark anthracite granite with a whisper of oxidized copper green — deep, elegant, a perfect dark background.",
+    specs: "4000 × 5600 px · 5:7 · sRGB JPG",
+  },
+  {
+    src: "/vecteezy-urban-bridge-blue-hour.jpg",
+    alt: "Urban Bridge — Blue Hour, a cable-stayed bridge glowing at blue hour over calm water with a city skyline",
+    width: 5600,
+    height: 4000,
+    collection: "Texture Collection",
+    title: "Urban Bridge — Blue Hour",
+    style:
+      "A cable-stayed bridge glowing at blue hour over calm water — deep blue sky, warm lights, city skyline behind.",
+    specs: "5600 × 4000 px · 7:5 · sRGB JPG",
+  },
+  {
+    src: "/vecteezy-clear-stream-limestone.jpg",
+    alt: "Clear Stream — Limestone Rocks, crystal-clear turquoise water flowing over pale limestone rocks",
+    width: 4000,
+    height: 5600,
+    collection: "Texture Collection",
+    title: "Clear Stream — Limestone Rocks",
+    style:
+      "Crystal-clear turquoise water flowing over pale limestone rocks — fresh, bright, naturally detailed.",
+    specs: "4000 × 5600 px · 5:7 · sRGB JPG",
+  },
+  {
+    src: "/vecteezy-living-room-travertine.jpg",
+    alt: "Luxurious Living Room — Travertine and Linen, a sunlit living room in travertine and linen with a lit fireplace",
+    width: 4000,
+    height: 5600,
+    collection: "Texture Collection",
+    title: "Luxurious Living Room — Travertine and Linen",
+    style:
+      "A sunlit living room in travertine and linen — warm neutrals, a lit fireplace, calm luxury.",
+    specs: "4000 × 5600 px · 5:7 · sRGB JPG",
+  },
+  {
+    src: "/vecteezy-frosted-fir-snow.jpg",
+    alt: "Frosted Fir — Fresh Snow, a frosted fir branch resting on fresh snow",
+    width: 4000,
+    height: 5600,
+    collection: "Texture Collection",
+    title: "Frosted Fir — Fresh Snow",
+    style:
+      "A frosted fir branch resting on fresh snow — pure white, quiet, with generous open space.",
+    specs: "4000 × 5600 px · 5:7 · sRGB JPG",
+  },
+  {
+    src: "/vecteezy-alpine-valley-river.jpg",
+    alt: "Alpine Valley — Winding River, an alpine valley seen from above with a winding river through green meadows",
+    width: 5600,
+    height: 4000,
+    collection: "Texture Collection",
+    title: "Alpine Valley — Winding River",
+    style:
+      "An alpine valley seen from above — a winding river through green meadows, layered blue ridges fading into the distance.",
+    specs: "5600 × 4000 px · 7:5 · sRGB JPG",
   },
 ];
 
@@ -86,7 +191,8 @@ export default function VecteezyPortfolio() {
         </p>
         <p className="text-base text-slate-600 max-w-2xl">
           By Nicholas Gagnon. Textures built to Vecteezy contributor
-          specifications — 4000 × 5600 px, 5:7, sRGB.
+          specifications — portrait 4000 × 5600 px or landscape 5600 ×
+          4000 px, sRGB.
         </p>
       </section>
 
@@ -122,8 +228,8 @@ export default function VecteezyPortfolio() {
                 <img
                   src={t.src}
                   alt={t.alt}
-                  width={4000}
-                  height={5600}
+                  width={t.width}
+                  height={t.height}
                   loading="lazy"
                   className="w-full h-auto border-4 border-[#E8112D]"
                 />
@@ -152,7 +258,7 @@ export default function VecteezyPortfolio() {
           <li>Photorealistic — indistinguishable from a real photograph</li>
           <li>No text, no logos, no watermarks, no people</li>
           <li>Generous copy space for text and graphics</li>
-          <li>Vertical 5:7 — 4000 × 5600 px, 22.4 MP</li>
+          <li>Portrait 5:7 or landscape 7:5 — 4000 × 5600 px or 5600 × 4000 px, 22.4 MP</li>
           <li>sRGB JPG, high quality, under 50 MB</li>
           <li>No borders or frames</li>
         </ul>
