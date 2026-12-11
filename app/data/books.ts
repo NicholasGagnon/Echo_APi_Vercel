@@ -547,19 +547,6 @@ Cinq histoires. Cinq destins extraordinaires. Cinq rencontres inoubliables avec 
   },
 
   {
-    id: "sam-altman-et-son-chatgpt-fr",
-    slug: "sam-altman-et-son-chatgpt",
-    langue: "fr",
-    titre: "Sam Altman et son ChatGPT",
-    auteur: "Nicholas Gagnon",
-    categorie: "Essai & Intelligence Artificielle",
-    pages: 55,
-    imageCouverture: "/livres/Sam Altman et son ChatGPT.jpg",
-    epubUrl: "/livres/sam-altman-et-son-chatgpt-2.epub",
-    themes: ["Sam Altman", "ChatGPT", "intelligence artificielle", "affect", "interfaces humaines"],
-    description: `En novembre 2022, OpenAI lance un produit qui défie toutes les conventions de l'industrie technologique. ChatGPT ne se présente pas comme un logiciel de calcul, mais comme un interlocuteur direct. Ce choix repose sur une intuition profonde de Sam Altman : les humains ne veulent pas simplement commander des machines, ils veulent dialoguer avec elles. Un essai sur l'intelligence artificielle, l'affect et l'avenir des interfaces humaines — du code brut à l'intelligence affective.`,
-  },
-  {
     id: "les-salaries-de-la-mort-tome-1-fr",
     slug: "les-salaries-de-la-mort-tome-1",
     langue: "fr",
@@ -632,7 +619,33 @@ Ce livre nous montre une façon de vivre sans ego et sans masque. Des gens qui s
     themes: ["immeuble noir", "violences cachées", "carnet", "survie", "voisins"],
     description: `À 24 ans, Cyn signe pour le 4B d'un immeuble noir : loyer bradé. Dès le premier jour, la gardienne la prévient. Ici, les locataires fuient la nuit. Entre une mère qui affame son enfant en silence, une femme qui fait battre son mari et un homme qui s'est acheté un faux fils, Cyn n'a plus le choix : pour survivre au numéro 17, elle doit apprendre à gérer l'horreur sans faire de faux pas.`,
   },
+  {
+    id: "la-famille-a-ignorer-fr",
+    slug: "la-famille-a-ignorer",
+    langue: "fr",
+    titre: "La famille à ignorer",
+    auteur: "Nicholas Gagnon",
+    categorie: "Thriller Psychologique",
+    pages: 220,
+    imageCouverture: "/livres/La famille à ignorer.png",
+    epubUrl: "/livres/la-famille-a-ignorer.epub",
+    themes: ["famille Moreau", "carnet noir", "Valbrune", "méfiance"],
+    description: `Et si la famille d'en face n'était pas celle que tout le monde croit ? Marc Delorme vient d'emménager à Valbrune avec Claire, Lucas et Emma. Une maison claire, des volets gris, un petit jardin : une famille normale, dans une rue normale. En face, les Moreau semblent tout aussi normaux. Julien jardine, les enfants jouent, la vie suit son cours. Mais Lucas remarque des détails qui ne collent pas : un vélo qui n'est plus à la même place, un linge qui a bougé, une fenêtre qu'il ne reconnaît plus. Il commence à tout noter dans un carnet noir, en trois colonnes : ce qu'il a vu, ce qu'il croit avoir vu, ce qui peut l'expliquer. Au début, personne ne le croit. Puis Claire regarde par la fenêtre de la cuisine, un peu plus longtemps chaque jour. Puis Marc, à son tour, voit ce que son fils voit. Et quand la peur devient une conviction, la famille Delorme n'a plus qu'une idée en tête : se protéger. Jusqu'au geste qu'on ne peut plus effacer. Un thriller psychologique sur le regard, le doute et la frontière fragile entre ce qu'on voit et ce qu'on croit voir.`,
+  },
   // =========================================================================
+  {
+    id: "lenfant-enterre-vivant-fr",
+    slug: "lenfant-enterre-vivant",
+    langue: "fr",
+    titre: "L'enfant enterré vivant",
+    auteur: "Nicholas Gagnon",
+    categorie: "Thriller Psychologique",
+    pages: 192,
+    imageCouverture: "/livres/L'enfant enterré vivant.png",
+    epubUrl: "/livres/l-enfant-enterre-vivant.epub",
+    themes: ["Billy Bérubé", "cercueil", "montre connectée", "souterrains", "course contre la montre"],
+    description: `Et si votre enfant de dix ans vous appelait depuis un cercueil ? Billy Bérubé se réveille enterré vivant, seul avec la montre connectée à son poignet. L'opératrice Sophie refuse de raccrocher pendant que John Leduc fouille les entrailles de la ville — pompage, ventilation, galeries oubliées — alors que la batterie s'épuise. Une course contre la montre, minute par minute, souffle par souffle.`,
+  },
   // 🇬🇧 OUVRAGES EN ANGLAIS
   // =========================================================================
   {

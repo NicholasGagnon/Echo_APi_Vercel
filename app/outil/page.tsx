@@ -304,19 +304,10 @@ function OutilTotemContent() {
   };
 
   const tools = [
-    { id: "01", side: "left", href: "/contenu", badge: "CRÉATION", image: "/200pages.png" },
-    { id: "02", side: "right", href: "/world", badge: "DÉBAT", image: "/pubworldfr2.png" },
-    { id: "03", side: "left", href: "/avis", badge: "ACHAT", image: "/avisfr.png" },
-    { id: "04", side: "right", href: "/fastbilling", badge: "FACTURE", image: "/facturemini.png" },
-    { id: "05", side: "left", href: "/calendar", badge: "CALENDRIER", image: "/calendrierfr2.png" },
-    { id: "06", side: "right", href: "/budget", badge: "BUDGET", image: "/budget.png" },
-    { id: "07", side: "left", href: "/vitality", badge: "FITNESS", image: "/vita.png" },
-    { id: "08", side: "right", href: "/horizonweb", badge: "MOTEUR WEB", image: "/horizon.png" },
-    { id: "09", side: "left", href: "/correcteur", badge: "CORRIGER", image: "/correcteur.png" },
-    { id: "10", side: "right", href: "/books", badge: "AUTEUR", image: "/auteur.png" },
-    { id: "11", side: "left", href: "/idea", badge: "ANALYSE", image: "/idee.png" },
-    { id: "12", side: "right", href: "/chat", badge: "CHAT", image: "/chat.png" },
-    { id: "13", side: "left", href: "/contratachat", badge: "CONTRAT", image: "/contrat.png" }
+    { id: "01", side: "left", href: "/contratachat", badge: "CONTRAT", image: "/contrat.png" },
+    { id: "02", side: "right", href: "/fastbilling", badge: "FACTURE", image: "/facturemini.png" },
+    { id: "03", side: "left", href: "/idea", badge: "ANALYSE", image: "/idee.png" },
+    { id: "04", side: "right", href: "/world", badge: "DÉBAT", image: "/world2.png" }
   ];
 
   const isPaidTier = userTier && userTier !== "free" && userTier !== "connected_free";

@@ -68,29 +68,43 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <head>
-        {/* Ezoic — scripts de confidentialité (avant le script header Ezoic) */}
-        <script
+        {/* Ezoic — scripts de confidentialité (avant le script header Ezoic).
+            En <Script> (next/script) : les <script> bruts dans le layout
+            cassent l'hydratation React (data-cfasync="false" vs null) et ne
+            s'exécutent pas côté client (erreurs Next.js 16.2.6, 10 déc. 2026). */}
+        <Script
           data-cfasync="false"
           src="https://cmp.gatekeeperconsent.com/min.js"
+          strategy="beforeInteractive"
         />
-        <script
+        <Script
           data-cfasync="false"
           src="https://the.gatekeeperconsent.com/cmp.min.js"
+          strategy="beforeInteractive"
         />
         {/* Ezoic — header script */}
-        <script async src="//www.ezojs.com/ezoic/sa.min.js" />
-        <script
+        <Script
+          data-cfasync="false"
+          src="//www.ezojs.com/ezoic/sa.min.js"
+          strategy="beforeInteractive"
+        />
+        <Script
+          id="ezstandalone-init"
+          strategy="beforeInteractive"
           dangerouslySetInnerHTML={{
             __html:
               "window.ezstandalone = window.ezstandalone || {}; ezstandalone.cmd = ezstandalone.cmd || [];",
           }}
         />
-        <script src="//ezoicanalytics.com/analytics.js" />
+        <Script
+          src="//ezoicanalytics.com/analytics.js"
+          strategy="afterInteractive"
+        />
         {/* Google AdSense */}
-        <script
-          async
+        <Script
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7747385867073475"
           crossOrigin="anonymous"
+          strategy="afterInteractive"
         />
       </head>
 
