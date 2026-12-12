@@ -6,7 +6,7 @@ export default function LibrairiePage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "EchoAI | La Librairie d'Auteur de Nicholas Gagnon",
+    name: "EchoBooks | La Librairie d'Auteur de Nicholas Gagnon",
     description:
       "Catalogue officiel des romans, thrillers psychologiques, dark romances et livres de science-fiction de Nicholas Gagnon en français et en anglais.",
     url: "https://echosai.ca",

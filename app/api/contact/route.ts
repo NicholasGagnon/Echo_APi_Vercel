@@ -23,7 +23,7 @@ export async function POST(req: NextRequest) {
     }
 
     const { error } = await resend.emails.send({
-      from: "Echo AI <noreply@echosai.ca>",
+      from: "EchoBooks <noreply@echosai.ca>",
       to,
       replyTo: email,
       subject: `[Echo ${type === "support" ? "Support" : "Contact"} — ${category}] ${subject}`,
@@ -31,7 +31,7 @@ export async function POST(req: NextRequest) {
         <div style="font-family: monospace; background: #09090b; color: #e4e4e7; padding: 32px; border-radius: 12px; max-width: 600px;">
           <div style="border-bottom: 1px solid #27272a; padding-bottom: 16px; margin-bottom: 24px;">
             <p style="color: #06b6d4; font-size: 11px; text-transform: uppercase; letter-spacing: 0.15em; margin: 0 0 4px;">
-              Echo AI — ${type === "support" ? "Demande de support" : "Message de contact"}
+              EchoBooks — ${type === "support" ? "Demande de support" : "Message de contact"}
             </p>
             <h2 style="color: #f4f4f5; font-size: 18px; margin: 0;">${subject}</h2>
           </div>
@@ -50,7 +50,7 @@ ${message}
             </div>
           </div>
           <p style="color: #3f3f46; font-size: 10px; margin-top: 32px; border-top: 1px solid #27272a; padding-top: 16px;">
-            Echo AI Ecosystem — echosai.ca
+            EchoBooks Ecosystem — echosai.ca
           </p>
         </div>
       `,

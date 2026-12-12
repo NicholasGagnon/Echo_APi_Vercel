@@ -337,8 +337,8 @@ export default function LibrairieClient({ books }: { books: Book[] }) {
         setResendEmail(trimmedEmail);
         setSignUpSuccess(
           fr
-            ? "Compte créé ! Vous êtes maintenant inscrit sur EchoAI."
-            : "Account created! You are now registered on EchoAI."
+            ? "Compte créé ! Vous êtes maintenant inscrit sur EchoBooks."
+            : "Account created! You are now registered on EchoBooks."
         );
         startResendCountdown();
       }
@@ -503,7 +503,7 @@ export default function LibrairieClient({ books }: { books: Book[] }) {
 
             <div className="flex items-center gap-2">
               <Link href="/" className="text-base font-mono font-black tracking-widest text-zinc-900 uppercase hover:text-cyan-600 transition-colors">
-                ECHOSAI
+                ECHOBOOKS
               </Link>
             </div>
 
@@ -649,7 +649,7 @@ export default function LibrairieClient({ books }: { books: Book[] }) {
           <div className="lg:col-span-4 flex justify-center lg:justify-end">
             <img
               src="/echo10.png"
-              alt="Echo AI System - Librairie Nicholas Gagnon"
+              alt="EchoBooks System - Librairie Nicholas Gagnon"
               className="w-full max-w-[170px] md:max-w-[190px] h-auto object-contain drop-shadow-[0_10px_25px_rgba(6,182,212,0.15)]"
             />
           </div>

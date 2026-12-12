@@ -320,7 +320,7 @@ function OutilTotemContent() {
           <div className="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center relative">
             <div className="flex items-center gap-6">
               <Link href="/outil" className="text-sm font-mono font-black tracking-[0.25em] text-zinc-900 uppercase">
-                ECHOSAI
+                ECHOBOOKS
               </Link>
             </div>
             
@@ -400,7 +400,7 @@ function OutilTotemContent() {
             </p>
           </div>
           <div className="lg:col-span-4 flex justify-center lg:justify-end">
-            <img src="/echo1.png" alt="Echo AI Core System" className="w-full max-w-[200px] h-auto object-contain drop-shadow-[0_10px_25px_rgba(6,182,212,0.15)]" />
+            <img src="/echo1.png" alt="EchoBooks Core System" className="w-full max-w-[200px] h-auto object-contain drop-shadow-[0_10px_25px_rgba(6,182,212,0.15)]" />
           </div>
         </div>
       </section>
@@ -485,7 +485,7 @@ function OutilTotemContent() {
 
             <div className="text-4xl mb-3">⚡</div>
             <h2 className="text-lg font-black text-white uppercase font-mono mb-1">
-              {fr ? "Abonnement EchoAI Premium" : "EchoAI Premium Subscription"}
+              {fr ? "Abonnement EchoBooks Premium" : "EchoBooks Premium Subscription"}
             </h2>
             <p className="text-xs text-zinc-400 mb-4 font-sans">
               {fr
@@ -517,7 +517,7 @@ function OutilTotemContent() {
                 </span>
               </div>
               <ul className="text-zinc-300 text-xs space-y-2 font-mono">
-                <li className="flex items-center gap-2 text-emerald-400">✓ <strong>Accès Illimité</strong> à tous les outils EchoAI</li>
+                <li className="flex items-center gap-2 text-emerald-400">✓ <strong>Accès Illimité</strong> à tous les outils EchoBooks</li>
                 <li className="flex items-center gap-2 text-emerald-400">✓ Génération haute vitesse prioritaire</li>
                 <li className="flex items-center gap-2 text-zinc-400">✓ Sauvegarde permanente de vos projets</li>
               </ul>
@@ -530,7 +530,7 @@ function OutilTotemContent() {
             >
               {isCheckoutLoading
                 ? (fr ? "CHARGEMENT DE STRIPE..." : "LOADING STRIPE...")
-                : (fr ? `Activer EchoAI Premium (${PRICES[currency].symbol}${PRICES[currency].amount}/mois)` : `Activate EchoAI Premium (${PRICES[currency].symbol}${PRICES[currency].amount}/mo)`)}
+                : (fr ? `Activer EchoBooks Premium (${PRICES[currency].symbol}${PRICES[currency].amount}/mois)` : `Activate EchoBooks Premium (${PRICES[currency].symbol}${PRICES[currency].amount}/mo)`)}
             </button>
           </div>
         </div>

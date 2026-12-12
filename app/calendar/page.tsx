@@ -66,7 +66,7 @@ function CalendarTutorialPopup({ lang, onClose, onConnect }: {
             <img src="/echo1.png" alt="Echo" className="w-full h-full object-cover" />
           </div>
           <div className="flex-1 min-w-0">
-            <p className="text-[10px] font-mono uppercase tracking-widest text-cyan-500/70 mb-1">Echo AI — Calendrier</p>
+            <p className="text-[10px] font-mono uppercase tracking-widest text-cyan-500/70 mb-1">EchoBooks — Calendrier</p>
             <h2 className="text-lg font-black text-zinc-100 leading-tight">
               {fr ? "👑 Synchronisation Google Calendar" : "👑 Google Calendar Sync"}
             </h2>
@@ -698,7 +698,7 @@ function CalendarContent() {
           
           <div className="flex items-center gap-6">
             <Link href="/outil" className="text-sm font-mono font-black tracking-[0.25em] text-white uppercase">
-              ECHOSAI
+              ECHOBOOKS
             </Link>
 
             <Link
@@ -1001,7 +1001,7 @@ function CalendarContent() {
                 </span>
               </div>
               <ul className="text-zinc-300 text-xs space-y-2 font-mono">
-                <li className="flex items-center gap-2 text-emerald-400">✓ <strong>Accès Illimité</strong> à tous les outils EchoAI</li>
+                <li className="flex items-center gap-2 text-emerald-400">✓ <strong>Accès Illimité</strong> à tous les outils EchoBooks</li>
                 <li className="flex items-center gap-2 text-emerald-400">✓ Synchronisation prioritaire</li>
               </ul>
             </div>
@@ -1021,7 +1021,7 @@ function CalendarContent() {
               }}
               className="w-full py-4 rounded-2xl font-black text-xs uppercase tracking-wider text-black bg-gradient-to-r from-amber-400 to-amber-500 hover:brightness-110 shadow-[0_0_25px_rgba(245,158,11,0.3)] cursor-pointer"
             >
-              {fr ? `Activer EchoAI Premium (${PRICES[currency].symbol}${PRICES[currency].amount}/mois)` : `Activate EchoAI Premium (${PRICES[currency].symbol}${PRICES[currency].amount}/mo)`}
+              {fr ? `Activer EchoBooks Premium (${PRICES[currency].symbol}${PRICES[currency].amount}/mois)` : `Activate EchoBooks Premium (${PRICES[currency].symbol}${PRICES[currency].amount}/mo)`}
             </button>
           </div>
         </div>

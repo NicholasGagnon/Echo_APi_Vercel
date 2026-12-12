@@ -625,7 +625,7 @@ function ChatContent() {
           
           <div className="flex items-center gap-6">
             <Link href="/outil" className="text-sm font-mono font-black tracking-[0.25em] text-white uppercase">
-              ECHOSAI
+              ECHOBOOKS
             </Link>
 
             <Link
@@ -1100,7 +1100,7 @@ function ChatContent() {
                 </span>
               </div>
               <ul className="text-zinc-300 text-xs space-y-2 font-mono">
-                <li className="flex items-center gap-2 text-emerald-400">✓ <strong>Accès Illimité</strong> à tous les outils EchoAI</li>
+                <li className="flex items-center gap-2 text-emerald-400">✓ <strong>Accès Illimité</strong> à tous les outils EchoBooks</li>
                 <li className="flex items-center gap-2 text-emerald-400">✓ Réponses prioritaires ultra-rapides</li>
               </ul>
             </div>
@@ -1120,7 +1120,7 @@ function ChatContent() {
               }}
               className="w-full py-4 rounded-2xl font-black text-xs uppercase tracking-wider text-black bg-gradient-to-r from-amber-400 to-amber-500 hover:brightness-110 shadow-[0_0_25px_rgba(245,158,11,0.3)] cursor-pointer"
             >
-              {fr ? `Activer EchoAI Premium (${PRICES[currency].symbol}${PRICES[currency].amount}/mois)` : `Activate EchoAI Premium (${PRICES[currency].symbol}${PRICES[currency].amount}/mo)`}
+              {fr ? `Activer EchoBooks Premium (${PRICES[currency].symbol}${PRICES[currency].amount}/mois)` : `Activate EchoBooks Premium (${PRICES[currency].symbol}${PRICES[currency].amount}/mo)`}
             </button>
           </div>
         </div>

@@ -124,7 +124,7 @@ export default function ContactModal({
             <img src="/echo1.png" alt="Echo" className="w-full h-full object-cover" />
           </div>
           <div className="flex-1 min-w-0">
-            <p className="text-[10px] font-mono uppercase tracking-widest text-cyan-500/70 mb-0.5">Echo AI</p>
+            <p className="text-[10px] font-mono uppercase tracking-widest text-cyan-500/70 mb-0.5">EchoBooks</p>
             <h2 className="text-xl font-black text-zinc-100 tracking-tight">
               {isSupport ? S.supportTitle : S.contactTitle}
             </h2>

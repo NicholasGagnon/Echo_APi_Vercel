@@ -43,15 +43,15 @@ import React from "react";
 import MaggieAccount from "./MaggieAccount";
 
 export const metadata = {
-  title: "Maggie Love | EchoAI",
+  title: "Maggie Love | EchoBooks",
   description:
     "Toutes les photos et vidéos de Maggie Love : le personnage IA créé par Maggie la Muse — vidéos TikTok, Shorts YouTube, vidéos du site et portraits.",
   openGraph: {
-    title: "Maggie Love | EchoAI",
+    title: "Maggie Love | EchoBooks",
     description:
       "Toutes les photos et vidéos de Maggie Love : le personnage IA créé par Maggie la Muse — vidéos TikTok, Shorts YouTube, vidéos du site et portraits.",
     url: "https://echosai.ca/maggie",
-    siteName: "EchoAI",
+    siteName: "EchoBooks",
     images: [
       {
         url: "https://echosai.ca/maggie-supergirl.png",
@@ -501,7 +501,7 @@ export default function MaggiePage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Maggie Love | EchoAI",
+    name: "Maggie Love | EchoBooks",
     description:
       "Toutes les photos et vidéos de Maggie Love : le personnage IA créé par Maggie la Muse — vidéos TikTok, Shorts YouTube, vidéos du site et portraits.",
     url: "https://echosai.ca/maggie",

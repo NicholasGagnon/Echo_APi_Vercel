@@ -20,14 +20,14 @@ export async function generateMetadata({
 
   if (!book) {
     return {
-      title: "Livre introuvable | EchoAI",
+      title: "Livre introuvable | EchoBooks",
     };
   }
 
   const description = book.description.slice(0, 160).replace(/\s+/g, " ").trim();
 
   return {
-    title: `${book.titre} — ${book.auteur} | EchoAI Librairie`,
+    title: `${book.titre} — ${book.auteur} | EchoBooks Librairie`,
     description,
     keywords: [book.titre, book.auteur, book.categorie, ...book.themes],
     alternates: {

@@ -5,7 +5,7 @@ export default function PrivacyPage() {
 
         <div className="mb-12">
           <div className="inline-block px-4 py-2 rounded-xl border border-cyan-500/30 bg-cyan-500/10 text-cyan-400 text-xs font-bold uppercase tracking-widest">
-            Echo AI
+            EchoBooks
           </div>
 
           <h1 className="text-5xl font-black mt-6 mb-4">
@@ -24,11 +24,11 @@ export default function PrivacyPage() {
               1. Introduction
             </h2>
             <p className="text-zinc-300 leading-8">
-              Welcome to Echo AI ("Echo AI", "we", "our", or "us"),
+              Welcome to EchoBooks ("EchoBooks", "we", "our", or "us"),
               operated by Nicholas Gagnon.
             </p>
             <p className="text-zinc-300 leading-8 mt-4">
-              This Privacy Policy explains how Echo AI collects,
+              This Privacy Policy explains how EchoBooks collects,
               uses, stores, and protects information when you use
               our services through echosai.ca.
             </p>
@@ -53,7 +53,7 @@ export default function PrivacyPage() {
             </h2>
             <p className="text-zinc-300 leading-8">
               When you choose to connect your Google account,
-              Echo AI may access calendar information that you
+              EchoBooks may access calendar information that you
               explicitly authorize through Google OAuth.
             </p>
 
@@ -83,7 +83,7 @@ export default function PrivacyPage() {
               </p>
               <p className="text-zinc-300 leading-8">
                 The use and transfer of raw or derived user data received 
-                from Google Workspace APIs by <strong>Echo AI</strong> will 
+                from Google Workspace APIs by <strong>EchoBooks</strong> will 
                 adhere to the{" "}
                 <a 
                   href="https://developers.google.com/terms/api-services-user-data-policy" 
@@ -121,7 +121,7 @@ export default function PrivacyPage() {
               6. Data Sharing
             </h2>
             <p className="text-zinc-300 leading-8">
-              Echo AI does not sell personal information.
+              EchoBooks does not sell personal information.
             </p>
             <p className="text-zinc-300 leading-8 mt-4">
               Information may only be shared with service providers 
@@ -138,7 +138,7 @@ export default function PrivacyPage() {
               data at any time.
             </p>
             <p className="text-zinc-300 leading-8 mt-4">
-              Once deletion is requested, Echo AI will make reasonable 
+              Once deletion is requested, EchoBooks will make reasonable 
               efforts to permanently remove stored information associated 
               with the account unless retention is required by law.
             </p>

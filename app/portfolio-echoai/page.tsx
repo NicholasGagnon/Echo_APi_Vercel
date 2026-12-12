@@ -53,7 +53,7 @@ export const metadata = {
     description:
       "Five print-ready greeting card templates: layered PSD files, A5, 300 dpi, CMYK Coated FOGRA27, with an empty photo frame ready for your own picture.",
     url: "https://echosai.ca/portfolio-echoai",
-    siteName: "EchoAI",
+    siteName: "EchoBooks",
     images: [
       {
         url: "https://echosai.ca/echoai-card-botanical.jpg",

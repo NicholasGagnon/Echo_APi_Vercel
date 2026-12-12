@@ -681,7 +681,7 @@ function FastBillingContent() {
             
             <div className="flex items-center gap-6">
               <Link href="/outil" className="text-sm font-mono font-black tracking-[0.25em] text-zinc-900 uppercase">
-                ECHOSAI
+                ECHOBOOKS
               </Link>
 
               <Link
@@ -770,7 +770,7 @@ function FastBillingContent() {
             </p>
           </div>
           <div className="lg:col-span-4 flex justify-center lg:justify-end">
-            <img src="/echo1.png" alt="Echo AI Core System" className="w-full max-w-[180px] h-auto object-contain drop-shadow-[0_10px_25px_rgba(6,182,212,0.15)]" />
+            <img src="/echo1.png" alt="EchoBooks Core System" className="w-full max-w-[180px] h-auto object-contain drop-shadow-[0_10px_25px_rgba(6,182,212,0.15)]" />
           </div>
         </div>
       </section>
@@ -989,7 +989,7 @@ function FastBillingContent() {
                 </span>
               </div>
               <ul className="text-zinc-300 text-xs space-y-2 font-mono">
-                <li className="flex items-center gap-2 text-emerald-400">✓ <strong>Accès Illimité</strong> à tous les outils EchoAI</li>
+                <li className="flex items-center gap-2 text-emerald-400">✓ <strong>Accès Illimité</strong> à tous les outils EchoBooks</li>
                 <li className="flex items-center gap-2 text-emerald-400">✓ Génération haute vitesse prioritaire</li>
                 <li className="flex items-center gap-2 text-zinc-400">✓ Sauvegarde permanente de vos projets</li>
               </ul>

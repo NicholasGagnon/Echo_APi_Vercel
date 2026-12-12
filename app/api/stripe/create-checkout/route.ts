@@ -65,7 +65,7 @@ export async function POST(req: Request) {
           price_data: {
             currency: normalizedCurrency,
             product_data: {
-              name: "Abonnement EchoAI Premium",
+              name: "Abonnement EchoBooks Premium",
               description: "Accès illimité à l'ensemble des modules d'IA Echo",
             },
             unit_amount: 399,

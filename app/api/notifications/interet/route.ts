@@ -47,7 +47,7 @@ export async function POST(req: NextRequest) {
     `).join("");
 
     const { error } = await resend.emails.send({
-      from: "Echo AI <noreply@echosai.ca>",
+      from: "EchoBooks <noreply@echosai.ca>",
       to: creator_email,
       // Plus de replyTo vers l'email du visiteur : l'identité reste protégée
       // tant que le destinataire n'a pas débloqué sa fiche.
@@ -56,7 +56,7 @@ export async function POST(req: NextRequest) {
         <div style="font-family: monospace; background: #09090b; color: #e4e4e7; padding: 32px; border-radius: 12px; max-width: 600px;">
           <div style="border-bottom: 1px solid #27272a; padding-bottom: 16px; margin-bottom: 24px;">
             <p style="color: #06b6d4; font-size: 11px; text-transform: uppercase; letter-spacing: 0.15em; margin: 0 0 4px;">
-              Echo AI — Affinité de Projets
+              EchoBooks — Affinité de Projets
             </p>
             <h2 style="color: #f4f4f5; font-size: 18px; margin: 0;">
               ${isTresInteresse ? "⭐ Très intéressé" : "💛 Intérêt reçu"}
@@ -98,7 +98,7 @@ export async function POST(req: NextRequest) {
           </a>
 
           <p style="color: #3f3f46; font-size: 10px; margin-top: 16px; border-top: 1px solid #27272a; padding-top: 16px;">
-            Echo AI Ecosystem — echosai.ca · Affinité de Projets
+            EchoBooks Ecosystem — echosai.ca · Affinité de Projets
           </p>
         </div>
       `,

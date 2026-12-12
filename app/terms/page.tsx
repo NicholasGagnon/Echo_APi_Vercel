@@ -4,7 +4,7 @@ export default function TermsPage() {
       <div className="max-w-4xl mx-auto">
         <div className="mb-12">
           <div className="inline-block px-4 py-2 rounded-xl border border-cyan-500/30 bg-cyan-500/10 text-cyan-400 text-xs font-bold uppercase tracking-widest">
-            Echo AI
+            EchoBooks
           </div>
 
           <h1 className="text-5xl font-black mt-6 mb-4">
@@ -23,7 +23,7 @@ export default function TermsPage() {
             </h2>
 
             <p className="text-zinc-300 leading-8">
-              By accessing or using Echo AI, you agree to be bound by
+              By accessing or using EchoBooks, you agree to be bound by
               these Terms of Service. If you do not agree with these
               terms, please do not use the service.
             </p>
@@ -35,7 +35,7 @@ export default function TermsPage() {
             </h2>
 
             <p className="text-zinc-300 leading-8">
-              Echo AI is a productivity and planning platform that may
+              EchoBooks is a productivity and planning platform that may
               provide note management, scheduling features, calendar
               synchronization, and AI-assisted tools.
             </p>
@@ -63,7 +63,7 @@ export default function TermsPage() {
             </h2>
 
             <p className="text-zinc-300 leading-8">
-              When authorized by the user, Echo AI may access and
+              When authorized by the user, EchoBooks may access and
               synchronize Google Calendar data in accordance with the
               permissions granted through Google OAuth.
             </p>
@@ -102,7 +102,7 @@ export default function TermsPage() {
             </p>
 
             <p className="text-zinc-300 leading-8 mt-4">
-              Upon deletion, Echo AI will make reasonable efforts to
+              Upon deletion, EchoBooks will make reasonable efforts to
               permanently remove user information unless retention is
               required by law or security obligations.
             </p>
@@ -114,7 +114,7 @@ export default function TermsPage() {
             </h2>
 
             <p className="text-zinc-300 leading-8">
-              Echo AI is provided on an "as is" and "as available"
+              EchoBooks is provided on an "as is" and "as available"
               basis without warranties of any kind.
             </p>
           </section>
@@ -125,7 +125,7 @@ export default function TermsPage() {
             </h2>
 
             <p className="text-zinc-300 leading-8">
-              To the maximum extent permitted by law, Echo AI and its
+              To the maximum extent permitted by law, EchoBooks and its
               operator shall not be liable for indirect, incidental,
               special, consequential, or punitive damages resulting
               from the use of the service.

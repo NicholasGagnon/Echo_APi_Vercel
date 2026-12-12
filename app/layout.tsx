@@ -6,7 +6,7 @@ import Script from "next/script";
 
 export const metadata = {
   metadataBase: new URL("https://echosai.ca"),
-  title: "EchoAI | La Librairie d'Auteur - Romans, Thrillers & IA",
+  title: "EchoBooks | La Librairie d'Auteur - Romans, Thrillers & IA",
   description:
     "Découvrez les romans, thrillers psychologiques et œuvres sur la conscience artificielle de Nicholas Gagnon. Lecture intégrale en ligne et téléchargement d'EPUB.",
   
@@ -15,17 +15,17 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "EchoAI | La Librairie d'Auteur - Romans & Thrillers",
+    title: "EchoBooks | La Librairie d'Auteur - Romans & Thrillers",
     description:
       "Plongez dans les romans, sagas et thrillers de Nicholas Gagnon au format EPUB. Extrait gratuit en ligne et achat immédiat.",
     url: "https://echosai.ca",
-    siteName: "EchoAI Librairie",
+    siteName: "EchoBooks Librairie",
     images: [
       {
         url: "https://echosai.ca/jojo.png",
         width: 1200,
         height: 630,
-        alt: "La Librairie d'Auteur EchoAI",
+        alt: "La Librairie d'Auteur EchoBooks",
       },
     ],
     locale: "fr_CA",
@@ -34,14 +34,14 @@ export const metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "EchoAI | La Librairie d'Auteur",
+    title: "EchoBooks | La Librairie d'Auteur",
     description:
       "Romans, thrillers psychologiques et récits sur l'IA par Nicholas Gagnon.",
     images: ["https://echosai.ca/jojo.png"],
   },
 
   keywords: [
-    "EchoAI", "Librairie d'auteur", "Nicholas Gagnon", "La Proposition", "Le Sang du Fauve", 
+    "EchoBooks", "Librairie d'auteur", "Nicholas Gagnon", "La Proposition", "Le Sang du Fauve", 
     "Les Enfants Rois", "L'enfant intouchable", "thriller psychologique", "roman policier", 
     "livre EPUB", "science-fiction", "intelligence artificielle", "lecture en ligne"
   ]

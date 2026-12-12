@@ -1185,7 +1185,7 @@ ${contextIntro}`;
               ⚡ {lang === "fr" ? "RETOUR AUX OUTILS" : "BACK TO TOOLS"}
             </Link>
             <Link href="/outil" className="text-xs font-mono font-black tracking-[0.2em] text-white uppercase">
-              ECHOSAI WORLD
+              ECHOBOOKS WORLD
             </Link>
           </div>
 
