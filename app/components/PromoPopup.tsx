@@ -151,10 +151,7 @@ export default function PromoPopup() {
     IMAGES_PROMO[slug] || "/promo/pub_intouchable_chatgpt.jpg";
 
   return (
-    <div
-      className="fixed inset-0 z-[100] flex items-center justify-center bg-black/70 backdrop-blur-sm p-4"
-      onClick={fermer}
-    >
+    <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/70 backdrop-blur-sm p-4">
       <div
         className="relative w-full max-w-md rounded-3xl border border-cyan-400/40 bg-zinc-950 text-white shadow-[0_0_60px_rgba(0,212,255,0.25)] p-6 sm:p-8 max-h-[92vh] overflow-y-auto"
         onClick={(e) => e.stopPropagation()}
