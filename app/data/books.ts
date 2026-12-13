@@ -1202,4 +1202,21 @@ How long can a child hold on in the dark, and how far will they go to bring him 
     themes: ["Netflix", "Reed Hastings", "Marc Randolph", "DVD by mail", "Blockbuster", "streaming"],
     description: `What if it all started with a late fee? In 1997, Marc Randolph and Reed Hastings turn a video-store frustration into a crazy idea: renting movies by mail, with no return dates and no penalties. From the red envelopes to the first click of streaming in 2007, this novel tells the birth of Netflix, the war against Blockbuster, and the stubborn conviction that cinema should come to the viewer, not the other way around.`,
   },
+  {
+    id: "le-quartier-des-fausses-apparences-fr",
+    slug: "le-quartier-des-fausses-apparences",
+    langue: "fr",
+    titre: "Le quartier des fausses apparences",
+    auteur: "Nicholas Gagnon",
+    categorie: "Thriller Psychologique",
+    pages: 216,
+    imageCouverture: "/livres/Le quartier des fausses apparences.png",
+    epubUrl: "/livres/le-quartier-des-fausses-apparences.epub",
+    themes: ["Sabrina Vachon", "voisins", "surveillance", "plainte", "caméras", "procès"],
+    description: `À 34 ans, Sabrina Vachon achète sa première maison, au 14, rue des Ormes. Le quartier semble parfait : pelouses tondues au cordeau, érables alignés comme des soldats, silence de carte postale.
+
+Dès le premier matin, son voisin Frank Bélanger est déjà là, sourire répété devant un miroir, ruban à mesurer à la main. La clôture, le règlement, les plaintes : ici, tout se surveille et tout se signale. En face, James Ferland, le voisin charmeur, semble être le seul à trouver ça drôle.
+
+Avocate, Sabrina sait se défendre. Mais quand les vérifications deviennent des caméras, que les jeudis soirs prennent un autre sens et que la police entre dans le décor, elle comprend que les apparences du quartier cachent autre chose. Et que prouver la vérité, même pour une avocate, peut coûter très cher.`,
+  },
 ];
