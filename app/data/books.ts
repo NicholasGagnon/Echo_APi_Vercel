@@ -1141,4 +1141,65 @@ Five stories. Five extraordinary destinies. Five unforgettable encounters with t
     themes: ["black building", "hidden violence", "notebook", "survival", "neighbours"],
     description: `At 24, Cyn signs for 4B in a black building: rent slashed, zero questions. From the first day, the caretaker warns her. Here, tenants flee in the night. Caught between a mother starving her child in silence, a woman who has her husband beaten, and a man who bought himself a fake son, Cyn has no choice: to survive at number 17, she must learn to manage horror without putting a foot wrong.`,
   },
+  {
+    id: "le-geant-la-naissance-de-netflix-fr",
+    slug: "le-geant-la-naissance-de-netflix",
+    langue: "fr",
+    titre: "Le Géant — La naissance de Netflix",
+    auteur: "Nicholas Gagnon",
+    categorie: "Roman & Suspense",
+    pages: 189,
+    imageCouverture: "/livres/Le Géant.png",
+    epubUrl: "/livres/le-geant-la-naissance-de-netflix-fr.epub",
+    themes: ["Netflix", "Reed Hastings", "Marc Randolph", "DVD par la poste", "Blockbuster", "streaming"],
+    description: `Et si tout avait commencé par des frais de retard ?
+
+Un soir de 1997, Marc Randolph attend devant un rayon vide : les six copies du film qu'il veut voir sont sorties, et aucune n'est encore revenue. À côté de lui, Reed Hastings. Entre eux, une frustration que des millions de clients de vidéoclubs connaissent par cœur : des films indisponibles, des retours à heure fixe, et des frais de retard pour un jour de retard.
+
+De cette frustration naît une idée folle : louer des films par la poste, sans date de retour, sans pénalité. Mais une idée ne suffit pas. Il faut un nom, on propose même « Kibble », comme des croquettes pour chien. Il faut convaincre des investisseurs, trouver des bureaux, une ancienne banque de Scotts Valley avec sa chambre forte, survivre aux pannes, aux doutes et à l'argent qui fond. Il faut tenir quand la Bourse s'écroule au printemps 2000 et que les caisses se vident. Il faut même aller proposer à Blockbuster de racheter la petite société, à Dallas, en septembre 2000, et essuyer un refus poli.
+
+Et puis il faut inventer l'abonnement, faire disparaître les pénalités, remplir des entrepôts, inventer des emballages, ouvrir des centres pour gagner une journée sur la livraison. Pendant ce temps, dans les centres de distribution, les enveloppes rouges continuent de circuler.
+
+Et un jour, dans une salle de démonstration, Reed montre à Marc un film qui se lance d'un simple clic, sans magasin à traverser, sans cassette à rembobiner, sans enveloppe à affranchir. « Tu ne livres plus rien. » « Si. Le film. »
+
+Le Géant raconte, comme un roman, la naissance de Netflix entre 1997 et 2007 : deux hommes ordinaires, une enveloppe rose, et une conviction têtue, que le cinéma doit venir au spectateur, et non l'inverse.`,
+  },
+  {
+    id: "the-child-buried-alive-en",
+    slug: "the-child-buried-alive",
+    langue: "en",
+    titre: "The Child Buried Alive",
+    auteur: "Nicholas Gagnon",
+    categorie: "Psychological Thriller",
+    pages: 192,
+    imageCouverture: "/livres/L'enfant enterré vivant_ang.png",
+    epubUrl: "/livres/the-child-buried-alive.epub",
+    themes: ["Billy Bérubé", "coffin", "connected watch", "underground tunnels", "race against time"],
+    description: `What if your ten-year-old son called you from inside a coffin?
+
+Billy Bérubé wakes up in the dark. Wood against his cheek. A lid a few centimetres above his face. His shoulders touch the sides. There is almost no air, almost no room, and no way out.
+
+His only link to the outside world is the smartwatch on his wrist. Somehow, the call goes through. On the other end of the line, Sophie, a 911 operator, hears a child's voice whispering from underground, and refuses to let go. She stays with him, minute after minute, keeping him calm, keeping him awake, keeping him alive while the search begins.
+
+John Leduc takes charge of the operation. With Lydia coordinating the teams, they sweep the city from below: pumping stations, ventilation shafts, forgotten galleries buried under the streets. Seventeen possible locations are narrowed to four priority zones, and still, every lead seems promising, and every lead collapses.
+
+Each stage of the night is stamped with a falling number: the time Billy has left. Forty-four minutes. Thirty-eight. Twenty-six. Seven. The numbers keep dropping while the teams dig through concrete and earth, and the battery on Billy's watch keeps draining.
+
+Billy can hear the search. The search cannot hear him. And somewhere beneath the streets, time is running out.
+
+How long can a child hold on in the dark, and how far will they go to bring him back?`,
+  },
+  {
+    id: "the-giant-the-birth-of-netflix-en",
+    slug: "the-giant-the-birth-of-netflix",
+    langue: "en",
+    titre: "The Giant — The Birth of Netflix",
+    auteur: "Nicholas Gagnon",
+    categorie: "Novel & Suspense",
+    pages: 167,
+    imageCouverture: "/livres/Le Géant_ang.png",
+    epubUrl: "/livres/the-giant-the-birth-of-netflix.epub",
+    themes: ["Netflix", "Reed Hastings", "Marc Randolph", "DVD by mail", "Blockbuster", "streaming"],
+    description: `What if it all started with a late fee? In 1997, Marc Randolph and Reed Hastings turn a video-store frustration into a crazy idea: renting movies by mail, with no return dates and no penalties. From the red envelopes to the first click of streaming in 2007, this novel tells the birth of Netflix, the war against Blockbuster, and the stubborn conviction that cinema should come to the viewer, not the other way around.`,
+  },
 ];
