@@ -533,20 +533,6 @@ Cinq histoires. Cinq destins extraordinaires. Cinq rencontres inoubliables avec 
     description: `Entre l'ombre et la lumière, il n'y a parfois aucune zone grise. Deux visions du monde s'affrontent jusqu'au point de rupture.`,
   },
   {
-    id: "impuissant-fr",
-    slug: "impuissant",
-    langue: "fr",
-    titre: "Impuissant",
-    auteur: "Nicholas Gagnon",
-    categorie: "Thriller Psychologique",
-    pages: 225,
-    imageCouverture: "/livres/couvertureAvecTitre.png",
-    epubUrl: "/livres/impuissant.epub",
-    themes: ["perte de contrôle", "angoisse", "thriller psychologique", "tension"],
-    description: `Assister à l'effondrement de tout ce qu'on aime sans pouvoir intervenir : le pire cauchemar devient réalité.`,
-  },
-
-  {
     id: "les-salaries-de-la-mort-tome-1-fr",
     slug: "les-salaries-de-la-mort-tome-1",
     langue: "fr",
