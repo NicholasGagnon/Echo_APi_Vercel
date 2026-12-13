@@ -153,7 +153,7 @@ export default function PromoPopup() {
   return (
     <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/70 backdrop-blur-sm p-4">
       <div
-        className="relative w-full max-w-md rounded-3xl border border-cyan-400/40 bg-zinc-950 text-white shadow-[0_0_60px_rgba(0,212,255,0.25)] p-6 sm:p-8 max-h-[92vh] overflow-y-auto"
+        className="relative w-full max-w-md rounded-3xl border border-cyan-400/40 bg-zinc-950 text-white shadow-[0_0_60px_rgba(0,212,255,0.25)] p-5 sm:p-6 max-h-[94vh] overflow-y-auto"
         onClick={(e) => e.stopPropagation()}
       >
         <button
@@ -168,17 +168,17 @@ export default function PromoPopup() {
           SUPER PROMO
         </div>
 
-        <h2 className="mt-4 text-3xl font-black tracking-tight">
+        <h2 className="mt-3 text-2xl font-black tracking-tight">
           CONNECTEZ-VOUS
         </h2>
         {/* Image de pub (comparatif de prix), demande de Kelsie */}
         <img
           src={imagePromo}
           alt="Même livre, même qualité : 14,99 $ sur Kobo, 2,50 $ directement chez l'auteur"
-          className="mt-5 mx-auto w-auto max-h-[48vh] rounded-2xl"
+          className="mt-3 mx-auto w-auto max-h-[30vh] rounded-2xl"
         />
 
-        <div className="mt-6 grid grid-cols-2 gap-3">
+        <div className="mt-4 grid grid-cols-2 gap-3">
           <button
             type="button"
             onClick={handleGoogle}
