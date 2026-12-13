@@ -1,6 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { AppProvider } from "../context/AppContext"; 
+import { AppProvider } from "../context/AppContext";
+import PromoPopup from "./components/PromoPopup"; 
 import { Analytics } from "@vercel/analytics/next";
 import Script from "next/script";
 
@@ -131,6 +132,7 @@ export default function RootLayout({
         {/* Un seul Provider global propre pour l'état de l'application */}
         <AppProvider>
           {children}
+          <PromoPopup />
         </AppProvider>
 
         {/* 📊 Suivi d'audience Vercel */}
