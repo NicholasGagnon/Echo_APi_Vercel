@@ -46,6 +46,7 @@ export default function BookDetailClient({
   const [currency, setCurrency] = useState<CurrencyCode>(fr ? "CAD" : "USD");
   const [user, setUser] = useState<any>(null);
   const [isOwned, setIsOwned] = useState<boolean>(false);
+  const [isPremium, setIsPremium] = useState<boolean>(false);
   const [isBuying, setIsBuying] = useState<boolean>(false);
   const [showReader, setShowReader] = useState<boolean>(false);
 
@@ -71,6 +72,43 @@ export default function BookDetailClient({
     }
   };
 
+  // Abonnement (Premium) : même vérification que le catalogue.
+  // L'intégralité est associée à l'achat OU à l'abonnement.
+  const verifierAbonnement = async (uid: string) => {
+    try {
+      const { data: pData } = await supabase
+        .from("profiles")
+        .select("user_tier")
+        .eq("id", uid)
+        .maybeSingle();
+      if (pData?.user_tier && pData.user_tier !== "free" && pData.user_tier !== "connected_free") {
+        setIsPremium(true);
+        return;
+      }
+      const { data: cData } = await supabase
+        .from("contenu_quotas")
+        .select("tier")
+        .eq("user_id", uid)
+        .maybeSingle();
+      if (cData?.tier && cData.tier !== "free" && cData.tier !== "connected_free") {
+        setIsPremium(true);
+        return;
+      }
+      const { data: wData } = await supabase
+        .from("world_quotas")
+        .select("tier")
+        .eq("user_id", uid)
+        .maybeSingle();
+      if (wData?.tier && wData.tier !== "free" && wData.tier !== "connected_free") {
+        setIsPremium(true);
+        return;
+      }
+      setIsPremium(false);
+    } catch {
+      setIsPremium(false);
+    }
+  };
+
   const chargerAchat = async (uid: string) => {
     try {
       const { data } = await supabase
@@ -88,6 +126,7 @@ export default function BookDetailClient({
       if (session?.user) {
         setUser(session.user);
         chargerAchat(session.user.id);
+        verifierAbonnement(session.user.id);
       }
     });
 
@@ -98,9 +137,11 @@ export default function BookDetailClient({
         setShowSignUpModal(false);
         clearAuthInputs();
         chargerAchat(session.user.id);
+        verifierAbonnement(session.user.id);
       } else {
         setUser(null);
         setIsOwned(false);
+        setIsPremium(false);
       }
     });
 
@@ -403,7 +444,7 @@ export default function BookDetailClient({
                   </span>
                 </div>
 
-                {isOwned ? (
+                {isOwned || isPremium ? (
                   <div className="space-y-3">
                     <button
                       onClick={() => setShowReader(true)}
@@ -413,6 +454,7 @@ export default function BookDetailClient({
                       <span>{fr ? "LIRE EN LIGNE (INTÉGRALITÉ)" : "READ ONLINE (FULL BOOK)"}</span>
                     </button>
 
+                    {isOwned && (
                     <button
                       onClick={handleDownload}
                       className="w-full py-3.5 rounded-2xl bg-zinc-800 hover:bg-zinc-700 text-emerald-400 border border-emerald-500/40 font-mono text-xs font-black uppercase tracking-wider transition-all flex items-center justify-center gap-2 cursor-pointer"
@@ -420,6 +462,7 @@ export default function BookDetailClient({
                       <span>📥</span>
                       <span>{fr ? "TÉLÉCHARGER LE FICHIER .EPUB (ACHETÉ)" : "DOWNLOAD .EPUB FILE (OWNED)"}</span>
                     </button>
+                    )}
                   </div>
                 ) : (
                   <div className="space-y-3">
@@ -632,7 +675,7 @@ export default function BookDetailClient({
         <SimpleReaderModal
           epubUrl={book.epubUrl}
           titre={book.titre}
-          isFullVersion={isOwned}
+          isFullVersion={isOwned || isPremium}
           fr={fr}
           onClose={() => setShowReader(false)}
           onBuy={handleBuy}
@@ -664,6 +707,7 @@ function SimpleReaderModal({
   const renditionRef = useRef<any>(null);
   const [pages, setPages] = useState<number>(0);
   const [limit, setLimit] = useState<boolean>(false);
+  const [erreurChargement, setErreurChargement] = useState<boolean>(false);
 
   useEffect(() => {
     let isMounted = true;
@@ -671,6 +715,10 @@ function SimpleReaderModal({
       try {
         const ePub = (await import("epubjs")).default;
         const res = await fetch(encodeURI(epubUrl));
+        if (!res.ok) {
+          if (isMounted) setErreurChargement(true);
+          return;
+        }
         const buffer = await res.arrayBuffer();
         if (!isMounted || !viewerRef.current) return;
 
@@ -687,7 +735,9 @@ function SimpleReaderModal({
         rendition.themes.fontSize("18px");
 
         await rendition.display();
-      } catch {}
+      } catch {
+        if (isMounted) setErreurChargement(true);
+      }
     })();
 
     return () => {
@@ -730,6 +780,15 @@ function SimpleReaderModal({
 
         <div className="flex-1 relative p-4">
           <div ref={viewerRef} className="w-full h-full" />
+          {erreurChargement && (
+            <div className="absolute inset-0 flex items-center justify-center p-6 text-center">
+              <p className="text-sm font-mono">
+                {fr
+                  ? "Le fichier du livre est introuvable pour le moment. Réessayez plus tard ou téléchargez l'EPUB."
+                  : "The book file could not be found right now. Please try again later or download the EPUB."}
+              </p>
+            </div>
+          )}
           {limit && !isFullVersion && (
             <div className="absolute inset-0 bg-black/90 backdrop-blur-sm flex items-center justify-center p-6 text-center text-white z-10">
               <div className="max-w-md space-y-4">
