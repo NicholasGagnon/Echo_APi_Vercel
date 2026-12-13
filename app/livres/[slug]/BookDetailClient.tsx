@@ -454,6 +454,23 @@ export default function BookDetailClient({
                       <span>{fr ? "LIRE EN LIGNE (INTÉGRALITÉ)" : "READ ONLINE (FULL BOOK)"}</span>
                     </button>
 
+                    {!isOwned && (
+                    <button
+                      onClick={handleBuy}
+                      disabled={isBuying}
+                      className="w-full py-3.5 rounded-2xl bg-cyan-400 hover:bg-cyan-300 text-zinc-950 font-black font-mono text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
+                    >
+                      <span>🛒</span>
+                      <span>
+                        {isBuying
+                          ? fr ? "PRÉPARATION DU PAIEMENT..." : "PREPARING CHECKOUT..."
+                          : fr
+                          ? `ACHETER POUR TÉLÉCHARGER (${PRICES[currency].amount} ${PRICES[currency].symbol})`
+                          : `BUY TO DOWNLOAD (${PRICES[currency].amount} ${PRICES[currency].symbol})`}
+                      </span>
+                    </button>
+                    )}
+
                     {isOwned && (
                     <button
                       onClick={handleDownload}
