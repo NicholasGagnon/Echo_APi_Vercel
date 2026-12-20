@@ -1,5 +1,0 @@
-Dossier temporaire pour heberger les designs Printerval.
-URL publique apres copie boite -> repo + push : https://echosai.ca/printerval/<nom-du-fichier>
-Noms de fichiers : minuscules et tirets seulement, jamais de majuscules ni d espaces.
-Voir le brief : printerval/brief-hebergement-site-echosai.md dans la boite.
-Retirer les images du site des que Printerval les a importees.
