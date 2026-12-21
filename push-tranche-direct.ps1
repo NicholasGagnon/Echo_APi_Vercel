@@ -1,7 +1,7 @@
 param([Parameter(Mandatory=$true)][string]$Liste)
 # Copie directe depuis le dossier Artistshot (originaux deja sur le PC),
 # renomme en slug pour les URL echosai.ca/printerval/<slug>.
-# Aucun depot d'images a attendre pour les tranches A, B et C (livres-horloge/public/printerval vide).
+# Lot bulk 16-25 : copie directe depuis Z:\muse\printerval\Artistshot, aucune image a deposer.
 $src = "Z:\muse\printerval\Artistshot"
 $dst = "C:\projetvision\horloge-vivante\public\printerval"
 New-Item -ItemType Directory -Force $dst | Out-Null
